@@ -221,6 +221,22 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   .readout .v{font-size:21px}
   .scroll-hint{display:none}
 }
+
+/* ===== MotionSites patterns, no slop ===== */
+.mhero .ghost{position:absolute;right:-2%;top:50%;transform:translateY(-50%);font-family:Archivo;font-weight:800;font-size:19vw;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);pointer-events:none;user-select:none;letter-spacing:-.02em}
+.spec-list{margin-top:36px;border-top:1px solid rgba(255,255,255,.14);max-width:430px}
+.spec-list div{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.09);font-size:13.5px}
+.spec-list .k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;padding-top:2px}
+.spec-list .v{font-weight:600;text-align:right}
+.line-mask{display:block;overflow:hidden}
+.line-mask>span{display:block;transform:translateY(110%);animation:rise 1s cubic-bezier(.16,1,.3,1) forwards}
+.line-mask:nth-child(2)>span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.pcard{position:relative;transition:border-color .25s,transform .25s}
+.pcard:hover{border-color:var(--navy);transform:translateY(-4px)}
+.pcard .idx{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent);font-weight:600}
+footer .giant{font-family:Archivo;font-weight:800;font-size:clamp(44px,9.5vw,128px);line-height:.95;letter-spacing:-.02em;color:#fff;margin-bottom:40px}
+footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55)}
 </style>
 </head>
 <body>
@@ -247,16 +263,22 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </nav>
 </div></header>
 
-<div class="mhero" id="mhero">
+<div class="mhero" id="mhero"><div class="ghost" aria-hidden="true">OP</div>
   
   <div class="wrap">
     <div>
       <p class="kicker">Om Pushpak Trading Co. · Vatva, Ahmedabad</p>
-      <h1>MS circle chahiye?<span class="thin">Stock ready hai.</span></h1>
+      <h1><span class="line-mask"><span>MS circle chahiye?</span></span><span class="line-mask"><span class="thin" style="display:block;font-weight:300;color:#9aa3ad">Stock ready hai.</span></span></h1>
       <p class="lead">Vatva, Ahmedabad se old aur new mild steel — MS circles, MS pipes, round bars. Size bhejo, stock aur aaj ka rate confirm karke dete hain. Kaam rukna nahi chahiye, bas yahi soch hai.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#enquire">Send your requirement</a>
         <a class="btn btn-ghost" href="#stock">See stock position</a>
+      </div>
+      <div class="spec-list">
+        <div><span class="k">Material</span><span class="v">Mild steel — old &amp; new</span></div>
+        <div><span class="k">Forms</span><span class="v">Circles · Pipes · Round bars</span></div>
+        <div><span class="k">Warehouse</span><span class="v">2,3 Radhe Estate, Vatva</span></div>
+        <div><span class="k">Dispatch</span><span class="v">Instant delivery, Ahmedabad</span></div>
       </div>
       <div class="size-ctl">
         <label><span>Try a size — drag</span><b id="heroDiaLabel">Ø 300 mm × 10 mm</b></label>
@@ -312,7 +334,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   <div class="pgrid">
     <div class="pcard">
             <div class="bd">
-        <h3>MS Circles</h3>
+        <div class="idx">01</div><h3>MS Circles</h3>
         <p>Our main line. Old and new mild steel circles in a wide range, kept ready in stock.</p>
         <p class="use"><b>Used for:</b> flanges, base plates, fabrication, general engineering</p>
         <a class="more" href="#enquire" onclick="pickProduct('MS Circles')">Send size, get rate →</a>
@@ -320,7 +342,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
     </div>
     <div class="pcard">
             <div class="bd">
-        <h3>MS Pipes</h3>
+        <div class="idx">02</div><h3>MS Pipes</h3>
         <p>MS round pipes supplied as per your size and quantity, dispatched directly from the warehouse.</p>
         <p class="use"><b>Used for:</b> structures, sheds, railings, fabrication</p>
         <a class="more" href="#enquire" onclick="pickProduct('MS Pipes')">Send size, get rate →</a>
@@ -328,7 +350,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
     </div>
     <div class="pcard">
             <div class="bd">
-        <h3>MS Round Bars</h3>
+        <div class="idx">03</div><h3>MS Round Bars</h3>
         <p>Round bars for machining and forging work. Share the diameter and quantity for availability.</p>
         <p class="use"><b>Used for:</b> machining, forging, engineering components</p>
         <a class="more" href="#enquire" onclick="pickProduct('MS Round Bars')">Send size, get rate →</a>
@@ -468,7 +490,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </div>
 </div></section>
 
-<footer><div class="wrap">
+<footer><div class="wrap"><div class="giant">Om <span>Pushpak</span></div>
   <div class="cols">
     <div>
       <h4>Om Pushpak Trading Co.</h4>
@@ -579,6 +601,16 @@ if(window.matchMedia('(pointer:fine)').matches){
 /* reveal on scroll */
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.08});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* scroll: disc drifts + spins with page */
+var discEl=document.getElementById('disc'),heroEl=document.getElementById('mhero');
+window.addEventListener('scroll',function(){
+  var y=window.scrollY;
+  if(y<window.innerHeight){
+    discEl.style.animationDuration=Math.max(8,46-y/28)+'s';
+    document.getElementById('discStage').style.transform='translateY('+(y*.16)+'px)';
+  }
+},{passive:true});
 </script>
 </body>
 </html>
