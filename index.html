@@ -224,6 +224,55 @@ footer .bottom{border-top:1px dashed var(--rule);margin-top:36px;padding-top:20p
   .stats-strip .wrap{grid-template-columns:1fr 1fr}
   .config .ring{left:50%;transform:translate(-50%,-58%)}
 }
+
+/* ===== unified dark below ===== */
+body{background:#14100e;background-image:none;color:#f2ede6}
+section{border-top:1px solid rgba(242,237,230,.12)}
+.page-no{color:#e0a51f}
+h2{color:#f2ede6}h2 em{color:#e0a51f}
+.sub{color:#b7ae9f}
+table{background:rgba(255,255,255,.04);border-color:rgba(242,237,230,.25)}
+th{background:rgba(255,255,255,.05);border-bottom-color:rgba(242,237,230,.25);color:#9a9182}
+td{border-bottom-color:rgba(242,237,230,.12)}
+tr:hover td{background:rgba(255,255,255,.05)}
+td .pdesc{color:#9a9182}
+td a.enq{color:#e0a51f}
+.tnote{color:#9a9182}
+.entries{border-top-color:rgba(242,237,230,.25)}
+.pentry{border-bottom-color:rgba(242,237,230,.12)}
+.pentry:hover{background:rgba(255,255,255,.04)}
+.pentry .idx{-webkit-text-stroke:1.5px #e0a51f}
+.pentry p{color:#b7ae9f}
+.pentry .use{color:#9a9182}
+.pentry a.more{color:#e0a51f}
+blockquote em{color:#e0a51f}
+.sig{color:#9a9182}
+.steps{background:rgba(255,255,255,.04);border-color:rgba(242,237,230,.25)}
+.step{border-right-color:rgba(242,237,230,.12);border-bottom-color:rgba(242,237,230,.12)}
+.step .n{color:#e0a51f}.step p{color:#b7ae9f}
+.faq{border-top-color:rgba(242,237,230,.25)}
+details{border-bottom-color:rgba(242,237,230,.12)}
+summary::after{color:#e0a51f}
+details p{color:#b7ae9f}
+.cinfo .row{border-bottom-color:rgba(242,237,230,.12)}
+.cinfo .k{color:#9a9182}.cinfo .v a{color:#f2ede6}.cinfo .v a:hover{color:#e0a51f}
+form.enquiry{background:rgba(255,255,255,.04);border-color:rgba(242,237,230,.25);box-shadow:none}
+form.enquiry .fsub{color:#9a9182}
+.field label{color:#9a9182}
+input[type=number],input[type=text],select{background:#1d1915;border-color:rgba(242,237,230,.3);color:#f2ede6}
+form.enquiry .btn-dark{background:#e0a51f;color:#14100e;border-color:#e0a51f}
+form.enquiry .btn-dark:hover{background:#f2b92e}
+.fnote{color:#9a9182}
+footer{border-top-color:rgba(242,237,230,.3)}
+footer .giant em{color:#e0a51f}
+footer h4{color:#9a9182}
+footer a{color:#cfc7ba}footer a:hover{color:#e0a51f}
+footer .bottom{border-top-color:rgba(242,237,230,.12);color:#9a9182}
+.mobilebar{background:#14100e;border-top-color:rgba(242,237,230,.25)}
+.mobilebar a{border-color:rgba(242,237,230,.35);color:#f2ede6}
+.mobilebar .m2{background:#e0a51f;color:#14100e;border-color:#e0a51f}
+.mark.in{color:#4cc38a}.mark.ask{color:#e0a51f}
+@media(max-width:900px){.config .ring{display:none}}
 </style>
 </head>
 <body>
@@ -287,71 +336,7 @@ footer .bottom{border-top:1px dashed var(--rule);margin-top:36px;padding-top:20p
 </div></div>
 </div>
 
-<header class="entry" style="padding-top:44px"><div class="wrap">
-<div class="challan" id="calculator">
-    <div class="ch">
-      <span class="t">Weight Challan — size daalo, wazan jaano</span>
-      <span class="n">Challan No. OP/W/001</span>
-    </div>
-    <div class="cb">
-      <div class="form">
-        <div class="field">
-          <label>Item</label>
-          <div class="choices">
-            <button class="choice on" id="tabCircle" onclick="setMode('circle')">MS Circle</button>
-            <button class="choice" id="tabPipe" onclick="setMode('pipe')">MS Pipe</button>
-          </div>
-        </div>
-        <div class="field">
-          <label id="diaLabel">Circle diameter (mm)</label>
-          <div class="inrow">
-            <input type="range" id="diaRange" min="50" max="1000" step="5" value="300" oninput="syncDia(this.value)">
-            <input type="number" id="dia" value="300" min="10" max="3000" oninput="syncDia(this.value)">
-            <span class="unit">mm</span>
-          </div>
-        </div>
-        <div class="field">
-          <label>Thickness</label>
-          <div class="choices" id="thChoices">
-            <button class="choice" onclick="setTh(6,this)">6 mm</button>
-            <button class="choice" onclick="setTh(8,this)">8 mm</button>
-            <button class="choice on" onclick="setTh(10,this)">10 mm</button>
-            <button class="choice" onclick="setTh(12,this)">12 mm</button>
-            <button class="choice" onclick="setTh(16,this)">16 mm</button>
-          </div>
-        </div>
-        <div class="field" id="lenField" style="display:none">
-          <label>Pipe length (metre / piece)</label>
-          <div class="inrow"><input type="number" id="len" value="6" min="1" max="12" step="0.5" oninput="calc()"><span class="unit">mtr</span></div>
-        </div>
-        <div class="field">
-          <label>Quantity (pieces)</label>
-          <div class="inrow"><input type="number" id="qty" value="100" min="1" max="100000" oninput="calc()"><span class="unit">pcs</span></div>
-        </div>
-        <div class="field">
-          <label>Material</label>
-          <div class="choices" id="typeChoices">
-            <button class="choice on" onclick="setType('New',this)">New steel</button>
-            <button class="choice" onclick="setType('Old',this)">Old steel</button>
-          </div>
-        </div>
-      </div>
-      <div class="total">
-        <div class="k">Total Weight</div>
-        <div class="big"><span id="totalKg">555</span> <small>kg</small></div>
-        <div class="rows">
-          <div><span>Item</span><b id="rItem">MS Circle · New</b></div>
-          <div><span>Size</span><b id="rSize">300 × 10 mm</b></div>
-          <div><span>Per piece</span><b id="rPer">5.55 kg</b></div>
-          <div><span>Quantity</span><b id="rQty">100 pcs</b></div>
-          <div><span>Total</span><b id="rTotal">555 kg</b></div>
-        </div>
-        <p class="note">Theoretical wazan (7,850 kg/m³). Asli wazan weighbridge par, slip ke saath.</p>
-        <button class="btn btn-dark" onclick="sendCalc()">Isi size ka rate maango</button>
-      </div>
-    </div>
-  </div>
-</div></header>
+
 
 <section id="stock" class="rv"><div class="wrap">
   <p class="page-no">Page 02 — Stock Register</p>
