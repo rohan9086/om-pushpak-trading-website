@@ -255,6 +255,16 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
 .story-prog{position:absolute;right:26px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
 .story-prog i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);display:block}
 .story-prog i.on{background:#f5b301;transform:scale(1.35)}
+
+/* configurator choices (Autoforge pattern) */
+.choices{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.choice{background:transparent;border:1px solid rgba(255,255,255,.3);color:#cfd6de;padding:9px 16px;border-radius:999px;font-weight:600;font-size:13.5px;cursor:pointer;font-family:Inter;transition:all .2s}
+.choice:hover{border-color:#fff;color:#fff}
+.choice.on{background:#f5b301;border-color:#f5b301;color:#101216}
+.ctl-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;margin-top:22px}
+.story-word{color:rgba(255,255,255,.92);-webkit-text-stroke:0;z-index:0}
+.story-disc{z-index:1}
+.story-cap{z-index:2}
 </style>
 </head>
 <body>
@@ -301,6 +311,19 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
       <div class="size-ctl">
         <label><span>Try a size — drag</span><b id="heroDiaLabel">Ø 300 mm × 10 mm</b></label>
         <input type="range" id="heroDia" min="100" max="800" step="10" value="300" oninput="heroSize(this.value)">
+      </div>
+      <div class="ctl-label">Thickness</div>
+      <div class="choices" id="thChoices">
+        <button class="choice" onclick="heroTh(6,this)">6 mm</button>
+        <button class="choice" onclick="heroTh(8,this)">8 mm</button>
+        <button class="choice on" onclick="heroTh(10,this)">10 mm</button>
+        <button class="choice" onclick="heroTh(12,this)">12 mm</button>
+        <button class="choice" onclick="heroTh(16,this)">16 mm</button>
+      </div>
+      <div class="ctl-label">Material</div>
+      <div class="choices" id="typeChoices">
+        <button class="choice on" onclick="heroType('New',this)">New steel</button>
+        <button class="choice" onclick="heroType('Old',this)">Old steel</button>
       </div>
       <div class="readout">
         <div><div class="k">Diameter</div><div class="v"><span id="roDia">300</span> <small>mm</small></div></div>
@@ -611,7 +634,7 @@ function sendEnquiry(e){
 }
 
 /* hero disc: size + tilt + readout */
-function heroSize(v){
+function heroSizeOld(v){
   var D=parseFloat(v), t=10;
   var per=Math.PI/4*Math.pow(D/1000,2)*(t/1000)*7850;
   document.getElementById('roDia').textContent=D;
@@ -678,6 +701,22 @@ window.addEventListener('scroll',function(){
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
 })();
+
+var heroState={D:300,t:10,type:'New'};
+function heroCalc(){
+  var per=Math.PI/4*Math.pow(heroState.D/1000,2)*(heroState.t/1000)*7850;
+  document.getElementById('roDia').textContent=heroState.D;
+  document.getElementById('roWt').textContent=per.toFixed(2);
+  document.getElementById('roTot').textContent=Math.round(per*100).toLocaleString('en-IN');
+  document.getElementById('heroDiaLabel').textContent='\u00d8 '+heroState.D+' mm \u00d7 '+heroState.t+' mm \u00b7 '+heroState.type;
+  var scale=0.62+(heroState.D-100)/700*0.55;
+  document.getElementById('discWrap').style.scale=scale;
+  document.getElementById('disc').style.filter=heroState.type==='Old'?'sepia(.45) brightness(.82) contrast(1.05)':'';
+}
+function heroTh(t,btn){heroState.t=t;document.querySelectorAll('#thChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';heroCalc()}
+function heroType(ty,btn){heroState.type=ty;document.querySelectorAll('#typeChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';heroCalc()}
+function heroSize(v){heroState.D=parseFloat(v);heroCalc()}
+heroCalc();
 </script>
 </body>
 </html>
