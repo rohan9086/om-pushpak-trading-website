@@ -168,6 +168,59 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   .mobilebar .m2{background:var(--navy);color:#fff}
   .mobilebar .m3{border:1px solid #c6ccd4;color:var(--ink)}
 }
+
+/* ===== MOTION HERO — the circle itself ===== */
+.mhero{background:#101216;color:#eef1f4;position:relative;overflow:hidden}
+.mhero .glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.13),transparent 62%);top:-320px;right:-260px;pointer-events:none}
+.mhero .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 90% 80% at 60% 40%,#000 30%,transparent 75%);pointer-events:none}
+.mhero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px;min-height:88vh}
+.mhero .kicker{font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#f5b301}
+.mhero h1{font-size:clamp(42px,6.4vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.02em;margin-top:18px}
+.mhero h1 .thin{display:block;font-weight:300;color:#9aa3ad}
+.mhero p.lead{margin-top:22px;color:#b7bec7;font-size:17px;max-width:46ch}
+.mhero .actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.mhero .btn-primary{background:#f5b301;color:#101216}
+.mhero .btn-primary:hover{background:#ffc61a}
+.mhero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#eef1f4}
+.mhero .btn-ghost:hover{border-color:#fff}
+.readout{display:flex;gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.14)}
+.readout div{padding:16px 26px 0 0;margin-right:26px}
+.readout .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#7d8590}
+.readout .v{font-size:26px;font-weight:800;margin-top:3px;font-variant-numeric:tabular-nums}
+.readout .v small{font-size:13px;color:#9aa3ad;font-weight:600}
+.disc-stage{position:relative;display:grid;place-items:center;min-height:480px;perspective:1100px}
+.disc-wrap{position:relative;transition:transform .35s ease-out;transform-style:preserve-3d}
+.disc{width:min(430px,78vw);aspect-ratio:1;border-radius:50%;position:relative;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 9%, rgba(0,0,0,.55) 9.4% 10.2%, transparent 10.6%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.05) 0 2px, transparent 2px 5px),
+    conic-gradient(from 210deg, #565d66, #aeb6bf 12%, #6a7178 26%, #c9d1d9 40%, #596068 55%, #9aa3ad 68%, #4c5259 82%, #b9c1ca 93%, #565d66);
+  box-shadow:0 50px 90px rgba(0,0,0,.65), inset 0 0 0 1px rgba(255,255,255,.18), inset 0 -30px 60px rgba(0,0,0,.45), inset 0 24px 44px rgba(255,255,255,.14);
+  animation:spin 46s linear infinite}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,rgba(255,255,255,.22) 24deg,transparent 60deg,transparent 180deg,rgba(255,255,255,.12) 210deg,transparent 250deg);animation:sheen 7s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sheen{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.ring{position:absolute;border:1px dashed rgba(245,179,1,.4);border-radius:50%;pointer-events:none}
+.ring.r1{width:min(520px,94vw);aspect-ratio:1;animation:spin 90s linear infinite reverse}
+.ring.r2{width:min(620px,110vw);aspect-ratio:1;border-color:rgba(255,255,255,.12);animation:spin 140s linear infinite}
+.disc-label{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#7d8590;white-space:nowrap}
+.size-ctl{margin-top:8px;max-width:430px}
+.size-ctl label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;display:flex;justify-content:space-between}
+.size-ctl label b{color:#f5b301;letter-spacing:0;font-size:13px}
+.size-ctl input[type=range]{width:100%;accent-color:#f5b301;margin-top:10px;height:28px}
+.scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#5f666f}
+.scroll-hint::after{content:"";display:block;width:1px;height:34px;background:linear-gradient(#f5b301,transparent);margin:8px auto 0;animation:drip 1.8s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+  .mhero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:64px;min-height:0;gap:8px}
+  .disc-stage{min-height:380px;order:-1}
+  .readout div{padding-right:16px;margin-right:16px}
+  .readout .v{font-size:21px}
+  .scroll-hint{display:none}
+}
 </style>
 </head>
 <body>
@@ -194,29 +247,37 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
-  <div>
-    <p class="kicker">Vatva, Ahmedabad</p>
-    <h1>MS circles and pipes, ready in stock.</h1>
-    <p class="lead">Om Pushpak Trading Co. is a dealer of old and new mild steel. We keep a wide range of MS circles and MS pipes at our Vatva warehouse, so your work does not wait for material.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="#enquire">Send your requirement</a>
-      <a class="btn btn-ghost" href="#calculator">Calculate weight</a>
+<div class="mhero" id="mhero">
+  <div class="grid-bg"></div><div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <p class="kicker">Om Pushpak Trading Co. · Vatva, Ahmedabad</p>
+      <h1>Steel circles,<span class="thin">ready when you are.</span></h1>
+      <p class="lead">Dealer of old &amp; new mild steel. MS circles and MS pipes kept ready at our Vatva warehouse — wide range, instant delivery, rate confirmed on your size.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#enquire">Send your requirement</a>
+        <a class="btn btn-ghost" href="#stock">See stock position</a>
+      </div>
+      <div class="size-ctl">
+        <label><span>Try a size — drag</span><b id="heroDiaLabel">Ø 300 mm × 10 mm</b></label>
+        <input type="range" id="heroDia" min="100" max="800" step="10" value="300" oninput="heroSize(this.value)">
+      </div>
+      <div class="readout">
+        <div><div class="k">Diameter</div><div class="v"><span id="roDia">300</span> <small>mm</small></div></div>
+        <div><div class="k">Weight / pc</div><div class="v"><span id="roWt">5.55</span> <small>kg</small></div></div>
+        <div><div class="k">100 pcs</div><div class="v"><span id="roTot">555</span> <small>kg</small></div></div>
+      </div>
     </div>
-    <ul class="points">
-      <li>Wide range, ready stock</li>
-      <li>Old &amp; new mild steel</li>
-      <li>Instant delivery</li>
-      <li>Competitive pricing</li>
-    </ul>
+    <div class="disc-stage" id="discStage">
+      <div class="ring r2"></div><div class="ring r1"></div>
+      <div class="disc-wrap" id="discWrap"><div class="disc" id="disc"></div></div>
+      <div class="disc-label">MS Circle · Mild Steel</div>
+    </div>
   </div>
-  <figure>
-    <img src="img/circles.jpg" alt="MS circles stacked at a steel warehouse">
-    <figcaption>MS circles in stock. Send your size — we confirm availability and the day's rate.</figcaption>
-  </figure>
-</div></div>
+  <div class="scroll-hint">Scroll</div>
+</div>
 
-<section id="stock"><div class="wrap">
+<section id="stock" class="rv"><div class="wrap">
   <h2>Current stock position</h2>
   <p class="sub">Steel rates move with the market every day, so we do not publish a rate list. Send your size and quantity — we confirm stock and the current rate on enquiry.</p>
   <table>
@@ -245,7 +306,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   <p class="tnote">Warehouse: 2,3 Radhe Estate, Vatva, Ahmedabad. Loading and dispatch from the same premises.</p>
 </div></section>
 
-<section class="soft" id="products"><div class="wrap">
+<section class="soft rv" id="products"><div class="wrap">
   <h2>Products</h2>
   <p class="sub">A company is built not just on products, but on its stock, system and commitment. That is where we put our effort.</p>
   <div class="pgrid">
@@ -286,7 +347,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </div>
 </div></section>
 
-<section id="calculator"><div class="wrap">
+<section id="calculator" class="rv"><div class="wrap">
   <h2>Steel weight calculator</h2>
   <p class="sub">Steel is sold by weight. Work out your requirement's weight before you enquire — for circles and pipes both. Then send the same size to us for stock and rate.</p>
 
@@ -348,7 +409,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </div>
 </div></section>
 
-<section class="soft" id="process"><div class="wrap">
+<section class="soft rv" id="process"><div class="wrap">
   <h2>How an order works</h2>
   <div class="steps">
     <div class="step"><div class="n">STEP 1</div><h3>Send your size</h3><p>Product, diameter, thickness and quantity — through the enquiry form or Instagram DM.</p></div>
@@ -358,7 +419,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
+<section id="faq" class="rv"><div class="wrap">
   <h2>Common questions</h2>
   <div class="faq">
     <details open><summary>Why are rates not listed on the website?</summary><p>Steel rates change with the market every day. A published rate would be outdated within days, so we quote the current rate against your exact size and quantity.</p></details>
@@ -369,7 +430,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
   </div>
 </div></section>
 
-<section class="soft" id="enquire"><div class="wrap">
+<section class="soft rv" id="enquire"><div class="wrap">
   <h2>Send an enquiry</h2>
   <p class="sub">Your requirements, our priority. Fill in your requirement and we will confirm stock and rate.</p>
   <div class="cgrid">
@@ -490,6 +551,31 @@ function sendEnquiry(e){
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done).catch(done)}else{done()}
   return false;
 }
+
+/* hero disc: size + tilt + readout */
+function heroSize(v){
+  var D=parseFloat(v), t=10;
+  var per=Math.PI/4*Math.pow(D/1000,2)*(t/1000)*7850;
+  document.getElementById('roDia').textContent=D;
+  document.getElementById('roWt').textContent=per.toFixed(2);
+  document.getElementById('roTot').textContent=Math.round(per*100).toLocaleString('en-IN');
+  document.getElementById('heroDiaLabel').textContent='\u00d8 '+D+' mm \u00d7 10 mm';
+  var scale=0.62+ (D-100)/700*0.55;
+  document.getElementById('disc').style.transform='';
+  document.getElementById('discWrap').style.scale=scale;
+}
+var stage=document.getElementById('discStage'),wrapEl=document.getElementById('discWrap');
+if(window.matchMedia('(pointer:fine)').matches){
+  stage.addEventListener('mousemove',function(e){
+    var r=stage.getBoundingClientRect();
+    var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+    wrapEl.style.transform='rotateY('+(x*16)+'deg) rotateX('+(-y*16)+'deg)';
+  });
+  stage.addEventListener('mouseleave',function(){wrapEl.style.transform=''});
+}
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 </script>
 </body>
 </html>
