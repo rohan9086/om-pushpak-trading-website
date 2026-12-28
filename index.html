@@ -3,435 +3,246 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Om Pushpak Trading Co. — MS Circles, MS Pipes, MS Round Bars | Vatva, Ahmedabad</title>
-<meta name="description" content="Om Pushpak Trading Co., 2,3 Radhe Estate, Vatva, Ahmedabad. Dealer of old & new mild steel — MS circles, MS pipes and MS round bars. Ready stock, instant delivery.">
+<title>Om Pushpak Trading Co. — MS Circles, Pipes & Round Bars | Vatva, Ahmedabad</title>
+<meta name="description" content="Om Pushpak Trading Co., 2,3 Radhe Estate, Vatva, Ahmedabad. Dealer of old & new mild steel — MS circles, MS pipes, MS round bars. Ready stock, instant delivery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1a1d21;--mut:#5b6068;--line:#dfe3e8;--bg:#ffffff;--soft:#f5f6f8;--navy:#1c2b3a;--accent:#b97e00;--green:#177245}
+:root{--paper:#f7f2e4;--paper2:#efe7d2;--ink:#23201a;--mut:#6f675a;--rule:#d8cdb2;--red:#b3372a;--navy:#26364a;--gold:#a87b12}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{overflow-x:hidden;max-width:100%}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-img{max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;
+  background-image:linear-gradient(rgba(35,32,26,.045) 1px,transparent 1px);background-size:100% 34px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:1060px;margin:0 auto;padding-left:22px;padding-right:22px}
 a{color:var(--navy)}
-/* header */
-.util{background:var(--navy);color:#c9d4df;font-size:13px}
-.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
-.util b{color:#fff;font-weight:600}
-header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:50}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand .mark{width:42px;height:42px;border-radius:8px;background:var(--navy);color:#f5b301;display:grid;place-items:center;font-weight:800;font-size:16px;flex:none}
-.brand .n{font-weight:800;font-size:18px;line-height:1.2}
-.brand .s{font-size:12.5px;color:var(--mut)}
-nav.main{display:flex;gap:26px;align-items:center}
-nav.main a{text-decoration:none;color:var(--ink);font-size:14.5px;font-weight:500}
-nav.main a:hover{color:var(--accent)}
-nav.main a.cta{background:var(--navy);color:#fff;padding:10px 18px;border-radius:7px;font-weight:600}
-nav.main a.cta:hover{background:#26394d}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:7px;padding:8px 12px;font-size:17px;cursor:pointer}
-/* hero */
-.hero{background:var(--soft);border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding-top:56px;padding-bottom:56px;align-items:center}
-.hero .kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.15;font-weight:800;margin-top:12px;letter-spacing:-.01em}
-.hero p.lead{margin-top:16px;color:var(--mut);font-size:17px;max-width:54ch}
-.hero .actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 24px;border-radius:7px;font-weight:600;text-decoration:none;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:Inter}
-.btn-primary{background:var(--navy);color:#fff}
-.btn-primary:hover{background:#26394d}
-.btn-ghost{background:#fff;border-color:#c6ccd4;color:var(--ink)}
-.btn-ghost:hover{border-color:var(--navy)}
-.hero .points{list-style:none;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;font-size:14.5px;color:var(--ink)}
-.hero .points li{padding-left:22px;position:relative}
-.hero .points li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--accent)}
-.hero figure{margin:0}
-.hero figure img{width:100%;height:380px;object-fit:cover;border-radius:10px;display:block}
-.hero figcaption{font-size:12.5px;color:var(--mut);margin-top:10px}
-/* sections */
-section{padding:64px 0}
-section.soft{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-h2{font-family:Archivo;font-size:clamp(24px,3.4vw,32px);font-weight:700;letter-spacing:-.01em;line-height:1.2}
-.sub{color:var(--mut);margin-top:12px;max-width:68ch}
-/* table */
-table{width:100%;border-collapse:collapse;margin-top:32px;background:#fff;border:1px solid var(--line);font-size:15px}
-th{text-align:left;background:var(--navy);color:#fff;font-weight:600;padding:14px 18px;font-size:13.5px;letter-spacing:.03em}
-td{padding:16px 18px;border-top:1px solid var(--line);vertical-align:top}
-tr:hover td{background:#fafbfc}
-td .pname{font-weight:700}
-td .pdesc{color:var(--mut);font-size:13.5px;margin-top:2px}
-.status{display:inline-block;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;white-space:nowrap}
-.status.in{background:#e3f2e9;color:var(--green)}
-.status.ask{background:#fdf0d3;color:#8a5f00}
-td a.enq{font-weight:600;text-decoration:none;white-space:nowrap}
-td a.enq:hover{text-decoration:underline}
-.tnote{font-size:13px;color:var(--mut);margin-top:14px}
-/* products */
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
-.pcard{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
-.pcard img{width:100%;height:190px;object-fit:cover;display:block}
-.pcard .bd{padding:22px}
-.pcard h3{font-size:18px;font-weight:700}
-.pcard p{color:var(--mut);font-size:14.5px;margin-top:8px}
-.pcard .use{font-size:13px;color:var(--ink);margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
-.pcard .use b{font-weight:600;color:var(--mut)}
-.pcard a.more{display:inline-block;margin-top:14px;font-weight:600;font-size:14.5px;text-decoration:none}
-.pcard a.more:hover{text-decoration:underline}
-/* calculator */
-.calcbox{margin-top:36px;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
-.calchead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.calchead .t{font-weight:700;font-size:16.5px}
-.tabs{display:flex;border:1px solid #c6ccd4;border-radius:7px;overflow:hidden}
-.tab{background:#fff;border:none;padding:9px 18px;font-weight:600;font-size:14px;cursor:pointer;font-family:Inter;color:var(--mut)}
-.tab.on{background:var(--navy);color:#fff}
-.calcbody{display:grid;grid-template-columns:1.1fr .9fr}
-.calcform{padding:28px 24px}
+/* register header */
+.reg-head{border-bottom:3px double var(--ink)}
+.reg-head .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;padding-top:26px;padding-bottom:18px;flex-wrap:wrap}
+.firm{font-family:Fraunces,serif;font-weight:800;font-size:clamp(26px,4.4vw,40px);line-height:1.05}
+.firm em{font-style:italic;font-weight:600;color:var(--red)}
+.firm-sub{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-top:8px}
+.reg-meta{text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut);line-height:1.9}
+.reg-meta b{color:var(--ink)}
+nav.reg{border-bottom:1px solid var(--ink);position:sticky;top:0;background:var(--paper);z-index:50}
+nav.reg .wrap{display:flex;gap:28px;align-items:center;padding-top:12px;padding-bottom:12px;overflow-x:auto;white-space:nowrap}
+nav.reg a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:600}
+nav.reg a:hover{color:var(--red)}
+nav.reg a.cta{margin-left:auto;background:var(--ink);color:var(--paper);padding:9px 18px;border-radius:3px}
+nav.reg a.cta:hover{background:var(--red)}
+/* hero entry */
+.entry{padding:64px 0 56px;position:relative}
+.entry .no{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.entry h1{font-family:Fraunces,serif;font-weight:800;font-size:clamp(40px,7.4vw,84px);line-height:1.02;margin-top:16px;max-width:12ch}
+.entry h1 em{font-style:italic;font-weight:600;color:var(--red)}
+.entry .lead{margin-top:24px;font-size:17.5px;color:#454036;max-width:56ch}
+.entry-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.stamp{position:absolute;right:4%;top:52px;width:168px;height:168px;border:3px solid var(--red);border-radius:50%;color:var(--red);
+  display:grid;place-items:center;text-align:center;transform:rotate(-11deg);opacity:.88;pointer-events:none;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.7;padding:18px;
+  box-shadow:inset 0 0 0 1.5px var(--paper),inset 0 0 0 3px var(--red)}
+.stamp b{font-size:15px}
+.ledger{border:1.5px solid var(--ink);background:#fbf7ea;box-shadow:7px 7px 0 rgba(35,32,26,.14)}
+.ledger .lh{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1.5px solid var(--ink);font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.ledger .lh b{color:var(--red)}
+.ledger .row{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-bottom:1px dashed var(--rule);font-size:15px}
+.ledger .row:last-child{border-bottom:none}
+.ledger .k{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding-top:3px}
+.ledger .v{font-weight:600;text-align:right}
+.ledger .v .in{color:#1d6b41}
+.ledger .v .ask{color:var(--gold)}
+/* configurator as challan */
+.challan{margin-top:44px;border:1.5px solid var(--ink);background:#fbf7ea;box-shadow:7px 7px 0 rgba(35,32,26,.14)}
+.challan .ch{display:flex;justify-content:space-between;gap:14px;padding:16px 22px;border-bottom:1.5px solid var(--ink);flex-wrap:wrap;align-items:center}
+.challan .ch .t{font-family:Fraunces,serif;font-weight:800;font-size:21px}
+.challan .ch .n{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut)}
+.challan .cb{display:grid;grid-template-columns:1.1fr .9fr}
+.challan .form{padding:26px 22px}
 .field{margin-bottom:22px}
-.field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px}
-.field .hint{font-size:12.5px;color:var(--mut);font-weight:400}
+.field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:9px}
 .inrow{display:flex;align-items:center;gap:12px}
-.inrow input[type=range]{flex:1;accent-color:var(--navy)}
-input[type=number],input[type=text],select{padding:12px 14px;border:1px solid #c6ccd4;border-radius:7px;font-size:15.5px;font-family:Inter;background:#fff;width:100%}
-input:focus,select:focus{outline:2px solid rgba(28,43,58,.25);border-color:var(--navy)}
-.inrow input[type=number]{width:110px;flex:none}
-.unit{color:var(--mut);font-size:13.5px;white-space:nowrap}
-.result{background:var(--soft);border-left:1px solid var(--line);padding:28px 24px;display:flex;flex-direction:column}
-.result .rk{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
-.result .big{font-size:44px;font-weight:800;line-height:1.1;margin-top:8px}
-.result .big small{font-size:17px;color:var(--mut);font-weight:600}
-.result table{margin-top:20px;border:none;background:transparent;font-size:14px}
-.result td{padding:9px 0;border-top:1px solid var(--line)}
-.result td:last-child{text-align:right;font-weight:600}
-.result .note{font-size:12.5px;color:var(--mut);margin-top:16px}
-.result .btn{margin-top:auto;text-align:center;width:100%}
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:36px}
-.step{border-top:3px solid var(--navy);padding-top:18px}
-.step .n{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.08em}
-.step h3{font-size:16.5px;font-weight:700;margin-top:6px}
-.step p{color:var(--mut);font-size:14.5px;margin-top:6px}
-/* gallery */
-.ggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
-.ggrid figure{margin:0}
-.ggrid img{width:100%;height:170px;object-fit:cover;border-radius:8px;display:block}
-.ggrid figcaption{font-size:13px;color:var(--mut);margin-top:8px}
+.inrow input[type=range]{flex:1;accent-color:var(--red)}
+input[type=number],input[type=text],select{padding:12px 14px;border:1.5px solid var(--ink);border-radius:3px;font-size:15.5px;font-family:'IBM Plex Mono',monospace;background:#fffdf4;width:100%}
+input:focus,select:focus{outline:2px solid rgba(179,55,42,.3)}
+.inrow input[type=number]{width:104px;flex:none}
+.unit{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--mut)}
+.choices{display:flex;gap:8px;flex-wrap:wrap}
+.choice{background:transparent;border:1.5px solid var(--ink);color:var(--ink);padding:8px 15px;border-radius:999px;font-weight:600;font-size:13.5px;cursor:pointer;font-family:Inter}
+.choice.on{background:var(--ink);color:var(--paper)}
+.total{background:var(--paper2);border-left:1.5px dashed var(--ink);padding:26px 22px;display:flex;flex-direction:column}
+.total .k{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.total .big{font-family:Fraunces,serif;font-weight:800;font-size:56px;line-height:1.05;margin-top:8px}
+.total .big small{font-size:19px;color:var(--mut)}
+.total .rows{margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:13.5px}
+.total .rows div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--rule)}
+.total .note{font-size:12.5px;color:var(--mut);margin-top:16px}
+.btn{display:inline-block;padding:14px 26px;border-radius:3px;font-weight:700;text-decoration:none;font-size:15px;border:1.5px solid var(--ink);cursor:pointer;font-family:Inter;text-align:center}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:var(--red);border-color:var(--red)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{border-color:var(--red);color:var(--red)}
+.total .btn{margin-top:auto;width:100%}
+/* sections as register pages */
+section{padding:64px 0;border-top:1px solid var(--rule)}
+.page-no{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2{font-family:Fraunces,serif;font-weight:800;font-size:clamp(28px,4.6vw,44px);line-height:1.1;margin-top:12px}
+h2 em{font-style:italic;font-weight:600;color:var(--red)}
+.sub{color:#454036;margin-top:14px;max-width:66ch;font-size:16px}
+/* register table */
+table{width:100%;border-collapse:collapse;margin-top:34px;border:1.5px solid var(--ink);background:#fbf7ea;font-size:15px}
+th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:14px 18px;border-bottom:1.5px solid var(--ink);background:var(--paper2)}
+td{padding:17px 18px;border-bottom:1px dashed var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fffdf4}
+td .pname{font-family:Fraunces,serif;font-weight:800;font-size:19px}
+td .pdesc{color:var(--mut);font-size:13.5px;margin-top:2px}
+.mark{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border:1.5px solid currentColor;border-radius:3px;white-space:nowrap;display:inline-block;transform:rotate(-1.5deg)}
+.mark.in{color:#1d6b41}
+.mark.ask{color:var(--gold)}
+td a.enq{font-weight:700;text-decoration:none;white-space:nowrap}
+td a.enq:hover{color:var(--red);text-decoration:underline}
+.tnote{font-size:13.5px;color:var(--mut);margin-top:14px;font-family:'IBM Plex Mono',monospace}
+/* product entries */
+.entries{margin-top:36px;border-top:1.5px solid var(--ink)}
+.pentry{display:grid;grid-template-columns:90px 1fr auto;gap:26px;padding:30px 6px;border-bottom:1px dashed var(--rule);align-items:start;transition:background .2s}
+.pentry:hover{background:rgba(251,247,234,.75)}
+.pentry .idx{font-family:Fraunces,serif;font-weight:800;font-size:40px;color:transparent;-webkit-text-stroke:1.5px var(--ink);line-height:1}
+.pentry h3{font-family:Fraunces,serif;font-weight:800;font-size:26px}
+.pentry p{color:#454036;margin-top:8px;max-width:58ch;font-size:15px}
+.pentry .use{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:12px}
+.pentry a.more{font-weight:700;text-decoration:none;white-space:nowrap;padding-top:8px}
+.pentry a.more:hover{color:var(--red);text-decoration:underline}
+/* quote page */
+.quote{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;margin-top:34px}
+blockquote{font-family:Fraunces,serif;font-size:clamp(21px,3vw,28px);line-height:1.45;font-weight:600}
+blockquote em{color:var(--red)}
+.sig{margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--mut);letter-spacing:.1em;text-transform:uppercase}
+/* steps as numbered entries */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;border:1.5px solid var(--ink);background:#fbf7ea}
+.step{padding:26px 22px;border-right:1px dashed var(--rule)}
+.step:last-child{border-right:none}
+.step .n{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--red);letter-spacing:.16em}
+.step h3{font-family:Fraunces,serif;font-weight:800;font-size:19px;margin-top:10px}
+.step p{color:#454036;font-size:14px;margin-top:8px}
 /* faq */
-.faq{margin-top:28px;border-top:1px solid var(--line)}
-details{border-bottom:1px solid var(--line);padding:18px 2px}
-summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";color:var(--mut);font-weight:700}
+.faq{margin-top:28px;border-top:1.5px solid var(--ink)}
+details{border-bottom:1px dashed var(--rule);padding:19px 4px}
+summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--red);font-family:Fraunces,serif;font-weight:800;font-size:20px}
 details[open] summary::after{content:"–"}
-details p{color:var(--mut);font-size:14.5px;margin-top:8px;max-width:75ch}
-/* contact */
+details p{color:#454036;font-size:14.5px;margin-top:9px;max-width:75ch}
+/* enquiry challan form */
 .cgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;margin-top:36px}
-.cinfo .row{padding:16px 0;border-bottom:1px solid var(--line)}
-.cinfo .k{font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
-.cinfo .v{font-weight:600;font-size:16.5px;margin-top:4px}
+.cinfo .row{padding:16px 0;border-bottom:1px dashed var(--rule)}
+.cinfo .k{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.cinfo .v{font-family:Fraunces,serif;font-weight:800;font-size:20px;margin-top:5px;line-height:1.35}
 .cinfo .v a{text-decoration:none}
-.cinfo .v a:hover{text-decoration:underline}
-form.enquiry{border:1px solid var(--line);border-radius:10px;padding:28px;background:#fff}
-form.enquiry h3{font-size:18px;font-weight:700}
+.cinfo .v a:hover{color:var(--red)}
+form.enquiry{border:1.5px solid var(--ink);background:#fbf7ea;padding:28px;box-shadow:7px 7px 0 rgba(35,32,26,.14)}
+form.enquiry h3{font-family:Fraunces,serif;font-weight:800;font-size:22px}
 form.enquiry .fsub{color:var(--mut);font-size:14px;margin:6px 0 22px}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 form.enquiry .btn{width:100%}
-.fnote{font-size:12.5px;color:var(--mut);margin-top:14px;text-align:center}
-footer{background:var(--navy);color:#c9d4df;padding:48px 0 40px;font-size:14px}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
-footer h4{color:#fff;font-size:15px;margin-bottom:12px}
-footer a{color:#c9d4df;text-decoration:none}
-footer a:hover{color:#fff;text-decoration:underline}
+.fnote{font-size:12.5px;color:var(--mut);margin-top:14px;text-align:center;font-family:'IBM Plex Mono',monospace}
+footer{border-top:3px double var(--ink);padding:52px 0 44px}
+footer .giant{font-family:Fraunces,serif;font-weight:800;font-size:clamp(40px,8.6vw,104px);line-height:1}
+footer .giant em{font-style:italic;font-weight:600;color:var(--red)}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-top:40px;font-size:14.5px}
+footer h4{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
 footer ul{list-style:none}
 footer li{margin-bottom:8px}
-footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#93a5b6}
+footer a{text-decoration:none}
+footer a:hover{color:var(--red);text-decoration:underline}
+footer .bottom{border-top:1px dashed var(--rule);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--mut)}
 .mobilebar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
 @media(max-width:900px){
-  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:16px 20px;gap:14px;border-bottom:1px solid var(--line)}
-  nav.main.open{display:flex}
-  .burger{display:block}
-  .hero .wrap{grid-template-columns:1fr;gap:32px;padding-top:40px;padding-bottom:40px}
-  .hero figure img{height:260px}
-  .pgrid,.steps,.cgrid,.calcbody{grid-template-columns:1fr}
-  .ggrid{grid-template-columns:1fr 1fr}
-  .result{border-left:none;border-top:1px solid var(--line)}
-  section{padding:48px 0}
+  .entry-grid,.quote,.cgrid,.challan .cb{grid-template-columns:1fr}
+  .total{border-left:none;border-top:1.5px dashed var(--ink)}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:none;border-bottom:1px dashed var(--rule)}
+  .step:last-child{border-bottom:none}
+  .pentry{grid-template-columns:56px 1fr}
+  .pentry a.more{grid-column:2}
+  .pentry .idx{font-size:30px}
+  .stamp{width:118px;height:118px;font-size:10px;top:18px;right:2%}
+  .stamp b{font-size:12px}
+  .reg-meta{text-align:left}
   .frow{grid-template-columns:1fr}
   footer .cols{grid-template-columns:1fr}
   footer{padding-bottom:110px}
-  table{font-size:14px}
-  th,td{padding:12px 12px}
+  section{padding:48px 0}
+  th,td{padding:12px}
   .hide-m{display:none}
-  .mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:9px}
-  .mobilebar a{flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:14px;padding:13px 4px;border-radius:7px;white-space:nowrap}
-  .mobilebar .m1{border:1px solid #c6ccd4;color:var(--ink)}
-  .mobilebar .m2{background:var(--navy);color:#fff}
-  .mobilebar .m3{border:1px solid #c6ccd4;color:var(--ink)}
+  .mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);border-top:1.5px solid var(--ink);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:9px}
+  .mobilebar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:13px 4px;border-radius:3px;white-space:nowrap;border:1.5px solid var(--ink);color:var(--ink)}
+  .mobilebar .m2{background:var(--ink);color:var(--paper)}
 }
-
-/* ===== MOTION HERO — the circle itself ===== */
-.mhero{background:#101216;color:#eef1f4;position:relative;overflow:hidden}
-.mhero .glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.13),transparent 62%);top:-320px;right:-260px;pointer-events:none}
-.mhero .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 90% 80% at 60% 40%,#000 30%,transparent 75%);pointer-events:none}
-.mhero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
-.mhero .kicker{font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#f5b301}
-.mhero h1{font-family:Archivo;font-size:clamp(42px,6.4vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.02em;margin-top:18px}
-.mhero h1 .thin{display:block;font-weight:300;color:#9aa3ad}
-.mhero p.lead{margin-top:22px;color:#b7bec7;font-size:17px;max-width:46ch}
-.mhero .actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
-.mhero .btn-primary{background:#f5b301;color:#101216}
-.mhero .btn-primary:hover{background:#ffc61a}
-.mhero .btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#eef1f4}
-.mhero .btn-ghost:hover{border-color:#fff}
-.readout{display:flex;gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.14)}
-.readout div{padding:16px 26px 0 0;margin-right:26px}
-.readout .k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#7d8590}
-.readout .v{white-space:nowrap;font-size:26px;font-weight:800;margin-top:3px;font-variant-numeric:tabular-nums}
-.readout .v small{font-size:13px;color:#9aa3ad;font-weight:600}
-.disc-stage{position:relative;display:grid;place-items:center;min-height:480px;perspective:1100px}
-.disc-wrap{position:relative;transition:transform .35s ease-out;transform-style:preserve-3d}
-.disc{width:min(430px,78vw);aspect-ratio:1;border-radius:50%;position:relative;
-  background:
-    radial-gradient(circle at 50% 50%, transparent 0 9%, rgba(0,0,0,.55) 9.4% 10.2%, transparent 10.6%),
-    repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.05) 0 2px, transparent 2px 5px),
-    conic-gradient(from 210deg, #565d66, #aeb6bf 12%, #6a7178 26%, #c9d1d9 40%, #596068 55%, #9aa3ad 68%, #4c5259 82%, #b9c1ca 93%, #565d66);
-  box-shadow:0 50px 90px rgba(0,0,0,.65), inset 0 0 0 1px rgba(255,255,255,.18), inset 0 -30px 60px rgba(0,0,0,.45), inset 0 24px 44px rgba(255,255,255,.14);
-  animation:spin 46s linear infinite}
-.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg,rgba(255,255,255,.22) 24deg,transparent 60deg,transparent 180deg,rgba(255,255,255,.12) 210deg,transparent 250deg);animation:sheen 7s ease-in-out infinite alternate}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes sheen{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
-.ring{position:absolute;border:1px dashed rgba(245,179,1,.4);border-radius:50%;pointer-events:none}
-.ring.r1{width:min(520px,94vw);aspect-ratio:1;animation:spin 90s linear infinite reverse}
-.ring.r2{width:min(620px,110vw);aspect-ratio:1;border-color:rgba(255,255,255,.12);animation:spin 140s linear infinite}
-.disc-label{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#7d8590;white-space:nowrap}
-.size-ctl{margin-top:8px;max-width:430px}
-.size-ctl label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;display:flex;justify-content:space-between}
-.size-ctl label b{color:#f5b301;letter-spacing:0;font-size:13px}
-.size-ctl input[type=range]{width:100%;accent-color:#f5b301;margin-top:10px;height:28px}
-.scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#5f666f}
-.scroll-hint::after{content:"";display:block;width:1px;height:34px;background:linear-gradient(#f5b301,transparent);margin:8px auto 0;animation:drip 1.8s ease-in-out infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-/* reveal on scroll */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.16,1,.3,1)}
-.rv.in{opacity:1;transform:none}
-@media(max-width:900px){
-  .mhero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:64px;min-height:0;gap:8px}
-  .disc-stage{min-height:380px;order:-1}
-  .readout div{padding-right:16px;margin-right:16px}
-  .readout .v{font-size:21px}
-  .scroll-hint{display:none}
-}
-
-/* ===== MotionSites patterns, no slop ===== */
-.mhero .ghost{position:absolute;right:-2%;top:50%;transform:translateY(-50%);font-family:Archivo;font-weight:800;font-size:19vw;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);pointer-events:none;user-select:none;letter-spacing:-.02em}
-.spec-list{margin-top:36px;border-top:1px solid rgba(255,255,255,.14);max-width:430px}
-.spec-list div{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.09);font-size:13.5px}
-.spec-list .k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;padding-top:2px}
-.spec-list .v{font-weight:600;text-align:right}
-.line-mask{display:block;overflow:hidden}
-.line-mask>span{display:block;transform:translateY(110%);animation:rise 1s cubic-bezier(.16,1,.3,1) forwards}
-.line-mask:nth-child(2)>span{animation-delay:.12s}
-@keyframes rise{to{transform:none}}
-.pcard{position:relative;transition:border-color .25s,transform .25s}
-.pcard:hover{border-color:var(--navy);transform:translateY(-4px)}
-.pcard .idx{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent);font-weight:600}
-footer .giant{font-family:Archivo;font-weight:800;font-size:clamp(44px,9.5vw,128px);line-height:.95;letter-spacing:-.02em;color:#fff;margin-bottom:40px}
-footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55)}
-
-/* ===== SCROLL STORY — disc journey ===== */
-.story{position:relative;background:#101216;color:#eef1f4}
-.story-track{height:340vh;position:relative}
-.story-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
-.story-word{position:absolute;left:50%;top:12%;transform:translateX(-50%);font-family:Archivo;font-weight:800;font-size:clamp(56px,13vw,190px);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);white-space:nowrap;transition:opacity .3s}
-.story-disc{width:min(420px,72vw);aspect-ratio:1;border-radius:50%;position:relative;will-change:transform;
-  background:repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.05) 0 2px, transparent 2px 5px),
-    conic-gradient(from 210deg,#565d66,#aeb6bf 12%,#6a7178 26%,#c9d1d9 40%,#596068 55%,#9aa3ad 68%,#4c5259 82%,#b9c1ca 93%,#565d66);
-  box-shadow:0 60px 110px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.18), inset 0 -30px 60px rgba(0,0,0,.45), inset 0 24px 44px rgba(255,255,255,.14)}
-.story-hole{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:12%;aspect-ratio:1;border-radius:50%;background:#101216;box-shadow:inset 0 0 0 2px rgba(0,0,0,.6), inset 0 6px 14px rgba(0,0,0,.8);transition:none}
-.story-cap{position:absolute;left:0;right:0;bottom:9%;text-align:center;padding:0 22px}
-.story-cap .t{font-family:Archivo;font-weight:700;font-size:clamp(24px,4.4vw,40px)}
-.story-cap .d{color:#9aa3ad;margin-top:8px;font-size:15.5px}
-.story-cap .cta{margin-top:20px;display:inline-block;background:#f5b301;color:#101216;font-weight:700;padding:13px 26px;border-radius:7px;text-decoration:none}
-.story-prog{position:absolute;right:26px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
-.story-prog i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);display:block}
-.story-prog i.on{background:#f5b301;transform:scale(1.35)}
-
-/* configurator choices (Autoforge pattern) */
-.choices{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.choice{background:transparent;border:1px solid rgba(255,255,255,.3);color:#cfd6de;padding:9px 16px;border-radius:999px;font-weight:600;font-size:13.5px;cursor:pointer;font-family:Inter;transition:all .2s}
-.choice:hover{border-color:#fff;color:#fff}
-.choice.on{background:#f5b301;border-color:#f5b301;color:#101216}
-.ctl-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7d8590;margin-top:22px}
-.story-word{color:rgba(255,255,255,.92);-webkit-text-stroke:0;z-index:0}
-.story-disc{z-index:1}
-.story-cap{z-index:2}
 </style>
 </head>
 <body>
 
-<div class="util"><div class="wrap">
-  <span>Dealer of <b>old &amp; new mild steel</b></span>
-  <span class="hide-m">2,3 Radhe Estate, Vatva, Ahmedabad</span>
-  <span>Ready stock · <b>Instant delivery</b></span>
+<div class="reg-head"><div class="wrap">
+  <div>
+    <div class="firm">Om <em>Pushpak</em> Trading Co.</div>
+    <div class="firm-sub">Dealer of old &amp; new mild steel · Est. Vatva, Ahmedabad</div>
+  </div>
+  <div class="reg-meta">
+    Warehouse — <b>2,3 Radhe Estate, Vatva</b><br>
+    Register No. — <b>MS / Circles / Pipes</b><br>
+    Delivery — <b>Instant, Ahmedabad</b>
+  </div>
 </div></div>
 
-<header class="site"><div class="wrap">
-  <a class="brand" href="#">
-    <span class="mark">OP</span>
-    <span><span class="n">Om Pushpak Trading Co.</span><br><span class="s">MS Circles · MS Pipes · Steel Trading</span></span>
-  </a>
-  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Menu">☰</button>
-  <nav class="main" id="nav">
-    <a href="#stock">Stock</a>
-    <a href="#products">Products</a>
-    <a href="#calculator">Weight Calculator</a>
-    <a href="#process">How It Works</a>
-    <a href="#faq">FAQ</a>
-    <a class="cta" href="#enquire">Send Enquiry</a>
-  </nav>
-</div></header>
+<nav class="reg"><div class="wrap">
+  <a href="#stock">Stock Register</a>
+  <a href="#products">Products</a>
+  <a href="#calculator">Weight Challan</a>
+  <a href="#process">Order Kaise</a>
+  <a href="#faq">Sawaal</a>
+  <a class="cta" href="#enquire">Requirement Bhejo</a>
+</div></nav>
 
-<div class="mhero" id="mhero"><div class="ghost" aria-hidden="true">OP</div>
-  
-  <div class="wrap">
+<header class="entry"><div class="wrap">
+  <div class="stamp"><span><b>Ready Stock</b><br>Instant<br>Delivery<br>Vatva</span></div>
+  <p class="no">Entry No. 01 — Aaj ka stock</p>
+  <div class="entry-grid">
     <div>
-      <p class="kicker">Om Pushpak Trading Co. · Vatva, Ahmedabad</p>
-      <h1><span class="line-mask"><span>MS circle chahiye?</span></span><span class="line-mask"><span class="thin" style="display:block;font-weight:300;color:#9aa3ad">Stock ready hai.</span></span></h1>
+      <h1>MS circle chahiye? <em>Stock ready hai.</em></h1>
       <p class="lead">Vatva, Ahmedabad se old aur new mild steel — MS circles, MS pipes, round bars. Size bhejo, stock aur aaj ka rate confirm karke dete hain. Kaam rukna nahi chahiye, bas yahi soch hai.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#enquire">Send your requirement</a>
-        <a class="btn btn-ghost" href="#stock">See stock position</a>
-      </div>
-      <div class="spec-list">
-        <div><span class="k">Material</span><span class="v">Mild steel — old &amp; new</span></div>
-        <div><span class="k">Forms</span><span class="v">Circles · Pipes · Round bars</span></div>
-        <div><span class="k">Warehouse</span><span class="v">2,3 Radhe Estate, Vatva</span></div>
-        <div><span class="k">Dispatch</span><span class="v">Instant delivery, Ahmedabad</span></div>
-      </div>
-      <div class="size-ctl">
-        <label><span>Try a size — drag</span><b id="heroDiaLabel">Ø 300 mm × 10 mm</b></label>
-        <input type="range" id="heroDia" min="100" max="800" step="10" value="300" oninput="heroSize(this.value)">
-      </div>
-      <div class="ctl-label">Thickness</div>
-      <div class="choices" id="thChoices">
-        <button class="choice" onclick="heroTh(6,this)">6 mm</button>
-        <button class="choice" onclick="heroTh(8,this)">8 mm</button>
-        <button class="choice on" onclick="heroTh(10,this)">10 mm</button>
-        <button class="choice" onclick="heroTh(12,this)">12 mm</button>
-        <button class="choice" onclick="heroTh(16,this)">16 mm</button>
-      </div>
-      <div class="ctl-label">Material</div>
-      <div class="choices" id="typeChoices">
-        <button class="choice on" onclick="heroType('New',this)">New steel</button>
-        <button class="choice" onclick="heroType('Old',this)">Old steel</button>
-      </div>
-      <div class="readout">
-        <div><div class="k">Diameter</div><div class="v"><span id="roDia">300</span> <small>mm</small></div></div>
-        <div><div class="k">Weight / pc</div><div class="v"><span id="roWt">5.55</span> <small>kg</small></div></div>
-        <div><div class="k">100 pcs</div><div class="v"><span id="roTot">555</span> <small>kg</small></div></div>
+      <div style="display:flex;gap:12px;margin-top:30px;flex-wrap:wrap">
+        <a class="btn btn-dark" href="#enquire">Requirement bhejo</a>
+        <a class="btn btn-line" href="#stock">Register dekho</a>
       </div>
     </div>
-    <div class="disc-stage" id="discStage">
-      
-      <div class="disc-wrap" id="discWrap"><div class="disc" id="disc"></div></div>
-      <div class="disc-label">MS Circle · Mild Steel</div>
-    </div>
-  </div>
-  <div class="scroll-hint">Scroll</div>
-</div>
-
-<div class="story" id="story">
-  <div class="story-track" id="storyTrack">
-    <div class="story-sticky">
-      <div class="story-word" id="storyWord">CIRCLE</div>
-      <div class="story-disc" id="storyDisc"><div class="story-hole" id="storyHole"></div></div>
-      <div class="story-cap">
-        <div class="t" id="storyTitle">MS Circles — hamari pehchan</div>
-        <div class="d" id="storyDesc">Old aur new, wide range ready stock. Flange, base plate, fabrication — size bhejo.</div>
-        <a class="cta" id="storyCta" href="#enquire" onclick="pickProduct('MS Circles')">Circle ka rate maango</a>
-      </div>
-      <div class="story-prog"><i class="on"></i><i></i><i></i></div>
-    </div>
-  </div>
-</div>
-
-<section id="stock" class="rv"><div class="wrap">
-  <h2>Stock ki haalat, saaf-saaf</h2>
-  <p class="sub">Rate hum website par nahi likhte, kyunki steel ka bhaav roz badalta hai. Kal ka likha rate aaj jhooth ho jayega. Size aur quantity bhejo — stock hai ya nahi, aur aaj ka rate kya hai, dono saaf bata denge.</p>
-  <table>
-    <thead><tr><th>Product</th><th class="hide-m">Range</th><th>Status</th><th></th></tr></thead>
-    <tbody>
-      <tr>
-        <td><span class="pname">MS Circles</span><div class="pdesc">Old &amp; new mild steel</div></td>
-        <td class="hide-m">Wide range of diameters and thickness</td>
-        <td><span class="status in">In stock</span></td>
-        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Circles')">Enquire →</a></td>
-      </tr>
-      <tr>
-        <td><span class="pname">MS Pipes</span><div class="pdesc">Round pipes for structure &amp; fabrication</div></td>
-        <td class="hide-m">As per requirement</td>
-        <td><span class="status in">In stock</span></td>
-        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Pipes')">Enquire →</a></td>
-      </tr>
-      <tr>
-        <td><span class="pname">MS Round Bars</span><div class="pdesc">For machining &amp; forging</div></td>
-        <td class="hide-m">As per requirement</td>
-        <td><span class="status ask">On enquiry</span></td>
-        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Round Bars')">Enquire →</a></td>
-      </tr>
-    </tbody>
-  </table>
-  <p class="tnote">Warehouse: 2,3 Radhe Estate, Vatva, Ahmedabad. Loading and dispatch from the same premises.</p>
-</div></section>
-
-<section class="soft rv" id="products"><div class="wrap">
-  <h2>Hum kya bechte hain</h2>
-  <p class="sub">Teen hi cheezein hain, aur teeno par poora dhyaan hai. Zyada bada catalogue dikhane se kaam nahi banta, stock ready rakhne se banta hai.</p>
-  <div class="pgrid">
-    <div class="pcard">
-            <div class="bd">
-        <div class="idx">01</div><h3>MS Circles</h3>
-        <p>Our main line. Old and new mild steel circles in a wide range, kept ready in stock.</p>
-        <p class="use"><b>Used for:</b> flanges, base plates, fabrication, general engineering</p>
-        <a class="more" href="#enquire" onclick="pickProduct('MS Circles')">Send size, get rate →</a>
-      </div>
-    </div>
-    <div class="pcard">
-            <div class="bd">
-        <div class="idx">02</div><h3>MS Pipes</h3>
-        <p>MS round pipes supplied as per your size and quantity, dispatched directly from the warehouse.</p>
-        <p class="use"><b>Used for:</b> structures, sheds, railings, fabrication</p>
-        <a class="more" href="#enquire" onclick="pickProduct('MS Pipes')">Send size, get rate →</a>
-      </div>
-    </div>
-    <div class="pcard">
-            <div class="bd">
-        <div class="idx">03</div><h3>MS Round Bars</h3>
-        <p>Round bars for machining and forging work. Share the diameter and quantity for availability.</p>
-        <p class="use"><b>Used for:</b> machining, forging, engineering components</p>
-        <a class="more" href="#enquire" onclick="pickProduct('MS Round Bars')">Send size, get rate →</a>
-      </div>
+    <div class="ledger">
+      <div class="lh"><span>Stock Ledger</span><b>Live</b></div>
+      <div class="row"><span class="k">MS Circles</span><span class="v"><span class="in">● In stock</span> — wide range</span></div>
+      <div class="row"><span class="k">MS Pipes</span><span class="v"><span class="in">● In stock</span> — as per size</span></div>
+      <div class="row"><span class="k">MS Round Bars</span><span class="v"><span class="ask">● On enquiry</span></span></div>
+      <div class="row"><span class="k">Material</span><span class="v">Old &amp; new mild steel</span></div>
+      <div class="row"><span class="k">Rate</span><span class="v">Roz ka bhaav, enquiry par</span></div>
     </div>
   </div>
 
-  </div></section>
-
-<section id="calculator" class="rv"><div class="wrap">
-  <h2>Wazan pehle, rate baad me</h2>
-  <p class="sub">Steel wazan se bikti hai, isliye enquiry se pehle apna wazan nikaal lo. Circle ho ya pipe — size daalo, per-piece aur total wazan saamne. Phir wahi size humein bhej do.</p>
-
-  <div class="calcbox">
-    <div class="calchead">
-      <span class="t">Weight calculator</span>
-      <div class="tabs">
-        <button class="tab on" id="tabCircle" onclick="setMode('circle')">MS Circle</button>
-        <button class="tab" id="tabPipe" onclick="setMode('pipe')">MS Pipe</button>
-      </div>
+  <div class="challan" id="calculator">
+    <div class="ch">
+      <span class="t">Weight Challan — size daalo, wazan jaano</span>
+      <span class="n">Challan No. OP/W/001</span>
     </div>
-    <div class="calcbody">
-      <div class="calcform">
+    <div class="cb">
+      <div class="form">
         <div class="field">
-          <label id="diaLabel">Circle diameter <span class="hint">(mm)</span></label>
+          <label>Item</label>
+          <div class="choices">
+            <button class="choice on" id="tabCircle" onclick="setMode('circle')">MS Circle</button>
+            <button class="choice" id="tabPipe" onclick="setMode('pipe')">MS Pipe</button>
+          </div>
+        </div>
+        <div class="field">
+          <label id="diaLabel">Circle diameter (mm)</label>
           <div class="inrow">
             <input type="range" id="diaRange" min="50" max="1000" step="5" value="300" oninput="syncDia(this.value)">
             <input type="number" id="dia" value="300" min="10" max="3000" oninput="syncDia(this.value)">
@@ -439,91 +250,164 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
           </div>
         </div>
         <div class="field">
-          <label>Thickness <span class="hint">(mm)</span></label>
-          <div class="inrow">
-            <input type="range" id="thRange" min="2" max="50" step="0.5" value="10" oninput="syncTh(this.value)">
-            <input type="number" id="th" value="10" min="1" max="100" step="0.5" oninput="syncTh(this.value)">
-            <span class="unit">mm</span>
+          <label>Thickness</label>
+          <div class="choices" id="thChoices">
+            <button class="choice" onclick="setTh(6,this)">6 mm</button>
+            <button class="choice" onclick="setTh(8,this)">8 mm</button>
+            <button class="choice on" onclick="setTh(10,this)">10 mm</button>
+            <button class="choice" onclick="setTh(12,this)">12 mm</button>
+            <button class="choice" onclick="setTh(16,this)">16 mm</button>
           </div>
         </div>
         <div class="field" id="lenField" style="display:none">
-          <label>Pipe length <span class="hint">(metre per piece)</span></label>
-          <div class="inrow">
-            <input type="number" id="len" value="6" min="1" max="12" step="0.5" oninput="calc()">
-            <span class="unit">mtr</span>
-          </div>
+          <label>Pipe length (metre / piece)</label>
+          <div class="inrow"><input type="number" id="len" value="6" min="1" max="12" step="0.5" oninput="calc()"><span class="unit">mtr</span></div>
         </div>
         <div class="field">
-          <label>Quantity <span class="hint">(pieces)</span></label>
-          <div class="inrow">
-            <input type="number" id="qty" value="100" min="1" max="100000" oninput="calc()">
-            <span class="unit">pcs</span>
+          <label>Quantity (pieces)</label>
+          <div class="inrow"><input type="number" id="qty" value="100" min="1" max="100000" oninput="calc()"><span class="unit">pcs</span></div>
+        </div>
+        <div class="field">
+          <label>Material</label>
+          <div class="choices" id="typeChoices">
+            <button class="choice on" onclick="setType('New',this)">New steel</button>
+            <button class="choice" onclick="setType('Old',this)">Old steel</button>
           </div>
         </div>
       </div>
-      <div class="result">
-        <div class="rk">Total weight</div>
-        <div class="big"><span id="totalKg">0</span> <small>kg</small></div>
-        <table>
-          <tr><td>Item</td><td id="rItem">MS Circle</td></tr>
-          <tr><td>Size</td><td id="rSize">300 × 10 mm</td></tr>
-          <tr><td>Weight per piece</td><td id="rPer">0 kg</td></tr>
-          <tr><td>Quantity</td><td id="rQty">100 pcs</td></tr>
-          <tr><td>Total</td><td id="rTotal">0 kg</td></tr>
-        </table>
-        <p class="note">Theoretical weight at steel density 7,850 kg/m³. Actual weight is confirmed on the weighbridge at loading.</p>
-        <button class="btn btn-primary" onclick="sendCalc()">Enquire for this size</button>
+      <div class="total">
+        <div class="k">Total Weight</div>
+        <div class="big"><span id="totalKg">555</span> <small>kg</small></div>
+        <div class="rows">
+          <div><span>Item</span><b id="rItem">MS Circle · New</b></div>
+          <div><span>Size</span><b id="rSize">300 × 10 mm</b></div>
+          <div><span>Per piece</span><b id="rPer">5.55 kg</b></div>
+          <div><span>Quantity</span><b id="rQty">100 pcs</b></div>
+          <div><span>Total</span><b id="rTotal">555 kg</b></div>
+        </div>
+        <p class="note">Theoretical wazan (7,850 kg/m³). Asli wazan weighbridge par, slip ke saath.</p>
+        <button class="btn btn-dark" onclick="sendCalc()">Isi size ka rate maango</button>
       </div>
     </div>
   </div>
+</div></header>
+
+<section id="stock" class="rv"><div class="wrap">
+  <p class="page-no">Page 02 — Stock Register</p>
+  <h2>Stock ki haalat, <em>saaf-saaf</em></h2>
+  <p class="sub">Rate hum website par nahi likhte, kyunki steel ka bhaav roz badalta hai. Kal ka likha rate aaj jhooth ho jayega. Size aur quantity bhejo — stock hai ya nahi, aur aaj ka rate kya hai, dono saaf bata denge.</p>
+  <table>
+    <thead><tr><th>Product</th><th class="hide-m">Range</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="pname">MS Circles</span><div class="pdesc">Old &amp; new mild steel</div></td>
+        <td class="hide-m">Wide range — diameter aur thickness</td>
+        <td><span class="mark in">In Stock</span></td>
+        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Circles')">Enquire →</a></td>
+      </tr>
+      <tr>
+        <td><span class="pname">MS Pipes</span><div class="pdesc">Structure aur fabrication ke liye</div></td>
+        <td class="hide-m">Size ke hisaab se</td>
+        <td><span class="mark in">In Stock</span></td>
+        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Pipes')">Enquire →</a></td>
+      </tr>
+      <tr>
+        <td><span class="pname">MS Round Bars</span><div class="pdesc">Machining aur forging ke liye</div></td>
+        <td class="hide-m">Size ke hisaab se</td>
+        <td><span class="mark ask">On Enquiry</span></td>
+        <td><a class="enq" href="#enquire" onclick="pickProduct('MS Round Bars')">Enquire →</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="tnote">Warehouse: 2,3 Radhe Estate, Vatva, Ahmedabad — loading aur dispatch yahin se.</p>
 </div></section>
 
-<section class="soft rv" id="process"><div class="wrap">
-  <h2>Order kaise hota hai</h2>
-  <div class="steps">
-    <div class="step"><div class="n">STEP 1</div><h3>Send your size</h3><p>Product, diameter, thickness and quantity — through the enquiry form or Instagram DM.</p></div>
-    <div class="step"><div class="n">STEP 2</div><h3>Stock &amp; rate confirmed</h3><p>We check warehouse stock and confirm availability with the day's rate.</p></div>
-    <div class="step"><div class="n">STEP 3</div><h3>Weighing &amp; loading</h3><p>Material is weighed and loaded, with the weight slip shared with you.</p></div>
-    <div class="step"><div class="n">STEP 4</div><h3>Dispatch</h3><p>Dispatch from Vatva, Ahmedabad. Instant delivery in and around the city.</p></div>
+<section id="products" class="rv"><div class="wrap">
+  <p class="page-no">Page 03 — Products</p>
+  <h2>Hum kya <em>bechte hain</em></h2>
+  <p class="sub">Teen hi cheezein hain, aur teeno par poora dhyaan hai. Zyada bada catalogue dikhane se kaam nahi banta, stock ready rakhne se banta hai.</p>
+  <div class="entries">
+    <div class="pentry">
+      <div class="idx">01</div>
+      <div>
+        <h3>MS Circles</h3>
+        <p>Hamari pehchan. Old aur new mild steel circles, wide range me ready stock — taaki size ke liye mana kam karna pade.</p>
+        <p class="use">Flanges · Base Plates · Fabrication · General Engineering</p>
+      </div>
+      <a class="more" href="#enquire" onclick="pickProduct('MS Circles')">Size bhejo, rate lo →</a>
+    </div>
+    <div class="pentry">
+      <div class="idx">02</div>
+      <div>
+        <h3>MS Pipes</h3>
+        <p>Structure, shed, railing aur fabrication ke liye MS pipes — requirement ke hisaab se quantity, warehouse se seedha dispatch.</p>
+        <p class="use">Structure · Sheds · Railings · Fabrication</p>
+      </div>
+      <a class="more" href="#enquire" onclick="pickProduct('MS Pipes')">Size bhejo, rate lo →</a>
+    </div>
+    <div class="pentry">
+      <div class="idx">03</div>
+      <div>
+        <h3>MS Round Bars</h3>
+        <p>Machining aur forging kaam ke liye round bars. Diameter aur quantity batao, availability aur rate confirm karte hain.</p>
+        <p class="use">Machining · Forging · Engineering Components</p>
+      </div>
+      <a class="more" href="#enquire" onclick="pickProduct('MS Round Bars')">Size bhejo, rate lo →</a>
+    </div>
   </div>
 </div></section>
 
-<section class="soft"><div class="wrap">
-  <h2>Hamari baat, hamare shabdon me</h2>
-  <div class="duo" style="display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:28px">
-    <blockquote style="font-size:19px;line-height:1.6;border-left:3px solid var(--accent);padding-left:20px">"Ek company sirf products se nahi, apne stock, system aur commitment se banti hai. Hum sirf material nahi bechna chahte — hum woh naam banna chahte hain jispar aap bharosa karo, jab bhi zaroorat pade."</blockquote>
+<section class="rv"><div class="wrap">
+  <p class="page-no">Page 04 — Hamari Baat</p>
+  <div class="quote">
     <div>
-      <p style="color:var(--mut)">November 2026 me humne ek aur warehouse joda — zyada jagah, zyada stock, taaki size ke liye mana kam karna pade. Vision ek hi hai: <strong style="color:var(--ink)">one solution for all your mild steel needs.</strong></p>
-      <p style="margin-top:14px;font-weight:700">Abhi toh shuruaat hai. Kahaani abhi bahut lambi hai.</p>
-      <p style="color:var(--mut);font-size:13.5px;margin-top:6px">— Om Pushpak Trading Co., Vatva, Ahmedabad</p>
+      <blockquote>"Ek company sirf products se nahi, apne <em>stock, system aur commitment</em> se banti hai. Hum sirf material nahi bechna chahte — hum woh naam banna chahte hain jispar aap bharosa karo, jab bhi zaroorat pade."</blockquote>
+      <p class="sig">— Om Pushpak Trading Co., Vatva</p>
     </div>
+    <div>
+      <p style="color:#454036">November 2026 me humne ek aur warehouse joda — zyada jagah, zyada stock. Vision ek hi hai: <strong>one solution for all your mild steel needs.</strong></p>
+      <p style="margin-top:18px;font-family:Fraunces,serif;font-weight:800;font-size:24px">Abhi toh shuruaat hai.<br><em style="color:var(--red)">Kahaani abhi bahut lambi hai.</em></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="process" class="rv"><div class="wrap">
+  <p class="page-no">Page 05 — Order</p>
+  <h2>Order <em>kaise hota hai</em></h2>
+  <div class="steps">
+    <div class="step"><div class="n">STEP 01</div><h3>Size bhejo</h3><p>Product, diameter, thickness, quantity — form ya Instagram DM se.</p></div>
+    <div class="step"><div class="n">STEP 02</div><h3>Stock + rate</h3><p>Warehouse check karke availability aur us din ka rate confirm.</p></div>
+    <div class="step"><div class="n">STEP 03</div><h3>Tol aur loading</h3><p>Material tola jata hai, loading hoti hai — wazan slip ke saath.</p></div>
+    <div class="step"><div class="n">STEP 04</div><h3>Dispatch</h3><p>Vatva se dispatch. Ahmedabad aur aas-paas instant delivery.</p></div>
   </div>
 </div></section>
 
 <section id="faq" class="rv"><div class="wrap">
-  <h2>Jo sab poochhte hain</h2>
+  <p class="page-no">Page 06 — Sawaal Jawaab</p>
+  <h2>Jo sab <em>poochhte hain</em></h2>
   <div class="faq">
-    <details open><summary>Why are rates not listed on the website?</summary><p>Steel rates change with the market every day. A published rate would be outdated within days, so we quote the current rate against your exact size and quantity.</p></details>
-    <details><summary>What is the difference between old and new steel?</summary><p>New material is fresh stock; old material is budget-friendly. We deal in both and will suggest what suits your work and budget.</p></details>
-    <details><summary>Which sizes do you keep?</summary><p>MS circles and pipes are kept in a wide range. Send your diameter and thickness — we will tell you clearly whether it is in stock or needs to be arranged.</p></details>
-    <details><summary>How fast is delivery?</summary><p>Our warehouse is at Vatva, Ahmedabad, and instant delivery is our standard for the city and nearby industrial areas. Timing is confirmed with your order, based on distance and quantity.</p></details>
-    <details><summary>How is weight confirmed?</summary><p>The calculator gives theoretical weight for planning. At loading, material is weighed on the weighbridge and the slip is shared — full transparency on weight.</p></details>
+    <details open><summary>Rate website par kyu nahi hai?</summary><p>Steel ka bhaav roz market ke saath badalta hai. Purana rate dikhana galat hoga — size bhejo, usi din ka sahi rate milega.</p></details>
+    <details><summary>Old aur new steel me kya farq hai?</summary><p>New material fresh hota hai, old material budget-friendly. Dono ka stock rehta hai — kaam aur budget ke hisaab se salah dete hain.</p></details>
+    <details><summary>Kaun se size milte hain?</summary><p>MS circles aur pipes ki wide range ready rehti hai. Diameter aur thickness bhejo — stock hai ya arrange hoga, saaf bata dete hain.</p></details>
+    <details><summary>Delivery kitni jaldi hoti hai?</summary><p>Warehouse Vatva, Ahmedabad me hai aur instant delivery hamari pehchan hai. Distance aur quantity par time confirm karte hain.</p></details>
+    <details><summary>Wazan kaise confirm hota hai?</summary><p>Challan calculator se theoretical wazan milta hai, asli wazan weighbridge par tola jata hai — slip ke saath, poori transparency.</p></details>
   </div>
 </div></section>
 
-<section class="soft rv" id="enquire"><div class="wrap">
-  <h2>Requirement bhejo</h2>
+<section id="enquire" class="rv"><div class="wrap">
+  <p class="page-no">Page 07 — Enquiry</p>
+  <h2>Requirement <em>bhejo</em></h2>
   <p class="sub">Size, quantity aur sheher — bas itna chahiye. Baaki hum dekh lenge.</p>
   <div class="cgrid">
     <div class="cinfo">
       <div class="row"><div class="k">Warehouse</div><div class="v">2,3 Radhe Estate, Vatva,<br>Ahmedabad</div></div>
       <div class="row"><div class="k">Instagram</div><div class="v"><a href="https://www.instagram.com/ompushpak.co/" target="_blank" rel="noopener">@ompushpak.co</a></div></div>
-      <div class="row"><div class="k">Products</div><div class="v">MS Circles · MS Pipes · MS Round Bars</div></div>
-      <div class="row"><div class="k">Our vision</div><div class="v">One solution for all your mild steel needs.</div></div>
+      <div class="row"><div class="k">Products</div><div class="v">MS Circles · MS Pipes ·<br>MS Round Bars</div></div>
+      <div class="row"><div class="k">Vision</div><div class="v">One solution for all your<br>mild steel needs.</div></div>
     </div>
     <form class="enquiry" onsubmit="return sendEnquiry(event)">
-      <h3>Requirement details</h3>
-      <p class="fsub">On submit, your enquiry is copied and Instagram opens — paste it in DM and send.</p>
+      <h3>Enquiry Challan</h3>
+      <p class="fsub">Submit karte hi enquiry copy hogi aur Instagram khulega — DM me paste karke bhej do.</p>
       <div class="frow">
         <div class="field"><label>Your name</label><input type="text" id="fName" placeholder="e.g. Rakesh Patel" required></div>
         <div class="field"><label>City</label><input type="text" id="fCity" placeholder="e.g. Ahmedabad" required></div>
@@ -540,16 +424,17 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
         <div class="field"><label>Size (diameter × thickness)</label><input type="text" id="fSize" placeholder="e.g. 300 × 10 mm" required></div>
         <div class="field"><label>Quantity</label><input type="text" id="fQty" placeholder="e.g. 100 pcs / 2 tonne" required></div>
       </div>
-      <button class="btn btn-primary" type="submit">Prepare enquiry</button>
-      <p class="fnote" id="formNote">We reply with stock availability and the current rate.</p>
+      <button class="btn btn-dark" type="submit">Enquiry taiyaar karo</button>
+      <p class="fnote" id="formNote">Jawaab me stock aur aaj ka rate milega.</p>
     </form>
   </div>
 </div></section>
 
-<footer><div class="wrap"><div class="giant">Om <span>Pushpak</span></div>
+<footer><div class="wrap">
+  <div class="giant">Om <em>Pushpak</em></div>
   <div class="cols">
     <div>
-      <h4>Om Pushpak Trading Co.</h4>
+      <h4>Firm</h4>
       <p>Dealer of old &amp; new mild steel. Wide range, reliable service, ready stock.</p>
       <p style="margin-top:10px">2,3 Radhe Estate, Vatva, Ahmedabad</p>
     </div>
@@ -562,11 +447,11 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
       </ul>
     </div>
     <div>
-      <h4>Quick links</h4>
+      <h4>Register</h4>
       <ul>
-        <li><a href="#stock">Stock position</a></li>
-        <li><a href="#calculator">Weight calculator</a></li>
-        <li><a href="#enquire">Send enquiry</a></li>
+        <li><a href="#stock">Stock register</a></li>
+        <li><a href="#calculator">Weight challan</a></li>
+        <li><a href="#enquire">Enquiry bhejo</a></li>
         <li><a href="https://www.instagram.com/ompushpak.co/" target="_blank" rel="noopener">Instagram</a></li>
       </ul>
     </div>
@@ -578,145 +463,61 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
 </div></footer>
 
 <div class="mobilebar">
-  <a class="m1" href="#stock">Stock</a>
+  <a href="#stock">Stock</a>
   <a class="m2" href="#enquire">Enquire</a>
-  <a class="m3" href="#calculator">Calculator</a>
+  <a href="#calculator">Challan</a>
 </div>
 
 <script>
-var mode='circle';
+var state={mode:'circle',D:300,t:10,type:'New'};
 function setMode(m){
-  mode=m;
-  document.getElementById('tabCircle').className='tab'+(m==='circle'?' on':'');
-  document.getElementById('tabPipe').className='tab'+(m==='pipe'?' on':'');
+  state.mode=m;
+  document.getElementById('tabCircle').className='choice'+(m==='circle'?' on':'');
+  document.getElementById('tabPipe').className='choice'+(m==='pipe'?' on':'');
   document.getElementById('lenField').style.display=m==='pipe'?'block':'none';
-  document.getElementById('diaLabel').innerHTML=(m==='circle'?'Circle diameter':'Pipe outer diameter')+' <span class="hint">(mm)</span>';
-  var dia=document.getElementById('dia'),dr=document.getElementById('diaRange');
-  if(m==='pipe'){dia.value=114;dr.min=15;dr.max=600;dr.value=114;document.getElementById('th').value=4;document.getElementById('thRange').value=4}
-  else{dia.value=300;dr.min=50;dr.max=1000;dr.value=300;document.getElementById('th').value=10;document.getElementById('thRange').value=10}
+  document.getElementById('diaLabel').textContent=m==='circle'?'Circle diameter (mm)':'Pipe outer diameter (mm)';
+  var dr=document.getElementById('diaRange');
+  if(m==='pipe'){state.D=114;dr.min=15;dr.max=600}else{state.D=300;dr.min=50;dr.max=1000}
+  dr.value=state.D;document.getElementById('dia').value=state.D;
   calc();
 }
-function syncDia(v){document.getElementById('dia').value=v;document.getElementById('diaRange').value=v;calc()}
-function syncTh(v){document.getElementById('th').value=v;document.getElementById('thRange').value=v;calc()}
+function syncDia(v){state.D=parseFloat(v)||0;document.getElementById('dia').value=v;document.getElementById('diaRange').value=v;calc()}
+function setTh(t,btn){state.t=t;document.querySelectorAll('#thChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';calc()}
+function setType(ty,btn){state.type=ty;document.querySelectorAll('#typeChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';calc()}
 function fmt(n){return n.toLocaleString('en-IN',{maximumFractionDigits:n<10?2:n<100?1:0})}
 function calc(){
-  var D=parseFloat(document.getElementById('dia').value)||0;
-  var t=parseFloat(document.getElementById('th').value)||0;
-  var q=parseFloat(document.getElementById('qty').value)||0;
-  var per=0;
-  if(mode==='circle'){per=Math.PI/4*Math.pow(D/1000,2)*(t/1000)*7850}
-  else{var L=parseFloat(document.getElementById('len').value)||0;per=Math.PI*((D-t)/1000)*(t/1000)*L*7850}
+  var q=parseFloat(document.getElementById('qty').value)||0,per=0;
+  if(state.mode==='circle'){per=Math.PI/4*Math.pow(state.D/1000,2)*(state.t/1000)*7850}
+  else{var L=parseFloat(document.getElementById('len').value)||0;per=Math.PI*((state.D-state.t)/1000)*(state.t/1000)*L*7850}
   var total=per*q;
   document.getElementById('totalKg').textContent=fmt(total);
   document.getElementById('rPer').textContent=fmt(per)+' kg';
   document.getElementById('rQty').textContent=fmt(q)+' pcs';
   document.getElementById('rTotal').textContent=fmt(total)+' kg'+(total>=1000?' ('+(total/1000).toFixed(2)+' tonne)':'');
-  document.getElementById('rItem').textContent=mode==='circle'?'MS Circle':'MS Pipe';
-  document.getElementById('rSize').textContent=D+' × '+t+' mm'+(mode==='pipe'?' × '+document.getElementById('len').value+' mtr':'');
-  return{per:per,total:total,D:D,t:t,q:q};
+  document.getElementById('rItem').textContent=(state.mode==='circle'?'MS Circle':'MS Pipe')+' · '+state.type;
+  document.getElementById('rSize').textContent=state.D+' × '+state.t+' mm'+(state.mode==='pipe'?' × '+document.getElementById('len').value+' mtr':'');
+  return{per:per,total:total,q:q};
 }
 calc();
 function pickProduct(p){document.getElementById('fProduct').value=p}
 function sendCalc(){
   var c=calc();
-  pickProduct(mode==='circle'?'MS Circles':'MS Pipes');
-  document.getElementById('fSize').value=c.D+' × '+c.t+' mm'+(mode==='pipe'?' × '+document.getElementById('len').value+' mtr':'');
+  pickProduct(state.mode==='circle'?'MS Circles':'MS Pipes');
+  document.getElementById('fType').value=state.type;
+  document.getElementById('fSize').value=state.D+' × '+state.t+' mm'+(state.mode==='pipe'?' × '+document.getElementById('len').value+' mtr':'');
   document.getElementById('fQty').value=c.q+' pcs (approx '+fmt(c.total)+' kg)';
   document.getElementById('enquire').scrollIntoView({behavior:'smooth'});
-  document.getElementById('formNote').textContent='Size from the calculator is filled in. Add your name and city to send.';
+  document.getElementById('formNote').textContent='Challan wala size bhar diya hai — naam aur sheher bhar ke bhejo.';
 }
 function sendEnquiry(e){
   e.preventDefault();
-  var msg='Namaste, Om Pushpak Trading Co.\n\nMy steel requirement:\n- Name: '+document.getElementById('fName').value+'\n- City: '+document.getElementById('fCity').value+'\n- Product: '+document.getElementById('fProduct').value+' ('+document.getElementById('fType').value+')\n- Size: '+document.getElementById('fSize').value+'\n- Quantity: '+document.getElementById('fQty').value+'\n\nPlease confirm stock availability and today\'s rate.';
-  function done(){document.getElementById('formNote').textContent='Enquiry copied. Paste it in the Instagram DM and send.';window.open('https://www.instagram.com/ompushpak.co/','_blank')}
+  var msg='Namaste, Om Pushpak Trading Co.\n\nMeri steel requirement:\n- Naam: '+document.getElementById('fName').value+'\n- Sheher: '+document.getElementById('fCity').value+'\n- Product: '+document.getElementById('fProduct').value+' ('+document.getElementById('fType').value+')\n- Size: '+document.getElementById('fSize').value+'\n- Quantity: '+document.getElementById('fQty').value+'\n\nKripya stock aur aaj ka rate confirm karein.';
+  function done(){document.getElementById('formNote').textContent='Enquiry copy ho gayi — Instagram DM me paste karke bhej do.';window.open('https://www.instagram.com/ompushpak.co/','_blank')}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done).catch(done)}else{done()}
   return false;
 }
-
-/* hero disc: size + tilt + readout */
-function heroSizeOld(v){
-  var D=parseFloat(v), t=10;
-  var per=Math.PI/4*Math.pow(D/1000,2)*(t/1000)*7850;
-  document.getElementById('roDia').textContent=D;
-  document.getElementById('roWt').textContent=per.toFixed(2);
-  document.getElementById('roTot').textContent=Math.round(per*100).toLocaleString('en-IN');
-  document.getElementById('heroDiaLabel').textContent='\u00d8 '+D+' mm \u00d7 10 mm';
-  var scale=0.62+ (D-100)/700*0.55;
-  document.getElementById('disc').style.transform='';
-  document.getElementById('discWrap').style.scale=scale;
-}
-var stage=document.getElementById('discStage'),wrapEl=document.getElementById('discWrap');
-if(window.matchMedia('(pointer:fine)').matches){
-  stage.addEventListener('mousemove',function(e){
-    var r=stage.getBoundingClientRect();
-    var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-    wrapEl.style.transform='rotateY('+(x*16)+'deg) rotateX('+(-y*16)+'deg)';
-  });
-  stage.addEventListener('mouseleave',function(){wrapEl.style.transform=''});
-}
-/* reveal on scroll */
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.08});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
-/* scroll: disc drifts + spins with page */
-var discEl=document.getElementById('disc'),heroEl=document.getElementById('mhero');
-window.addEventListener('scroll',function(){
-  var y=window.scrollY;
-  if(y<window.innerHeight){
-    discEl.style.animationDuration=Math.max(8,46-y/28)+'s';
-    document.getElementById('discStage').style.transform='translateY('+(y*.16)+'px)';
-  }
-},{passive:true});
-
-/* scroll story: circle -> pipe -> bar */
-(function(){
-  var track=document.getElementById('storyTrack'),disc=document.getElementById('storyDisc'),
-      hole=document.getElementById('storyHole'),word=document.getElementById('storyWord'),
-      title=document.getElementById('storyTitle'),desc=document.getElementById('storyDesc'),
-      cta=document.getElementById('storyCta'),dots=document.querySelectorAll('.story-prog i');
-  var scenes=[
-    {w:'CIRCLE',t:'MS Circles \u2014 hamari pehchan',d:'Old aur new, wide range ready stock. Flange, base plate, fabrication \u2014 size bhejo.',c:'Circle ka rate maango',p:'MS Circles',hole:12,scale:1},
-    {w:'PIPE',t:'MS Pipes \u2014 structure ke liye',d:'Shed, railing, fabrication. Size aur quantity batao, warehouse se seedha dispatch.',c:'Pipe ka rate maango',p:'MS Pipes',hole:64,scale:.92},
-    {w:'BAR',t:'MS Round Bars \u2014 machining ke liye',d:'Diameter batao, availability confirm karte hain. Forging aur engineering kaam ke liye.',c:'Bar ka rate maango',p:'MS Round Bars',hole:0,scale:.58}
-  ];
-  var cur=-1;
-  function onScroll(){
-    var r=track.getBoundingClientRect();
-    var total=track.offsetHeight-window.innerHeight;
-    var p=Math.min(1,Math.max(0,-r.top/total));
-    var idx=Math.min(2,Math.floor(p*3));
-    var local=(p*3)-idx;
-    var a=scenes[idx],b=scenes[Math.min(2,idx+1)];
-    var holeW=a.hole+(b.hole-a.hole)*Math.min(1,local*1.6);
-    var sc=a.scale+(b.scale-a.scale)*Math.min(1,local*1.6);
-    hole.style.width=holeW+'%';
-    disc.style.transform='rotate('+(p*540)+'deg) scale('+sc+')';
-    if(idx!==cur){
-      cur=idx;
-      word.textContent=a.w;title.textContent=a.t;desc.textContent=a.d;cta.textContent=a.c;
-      cta.setAttribute('onclick',"pickProduct('"+a.p+"')");
-      dots.forEach(function(d,i){d.className=i===idx?'on':''});
-    }
-  }
-  window.addEventListener('scroll',onScroll,{passive:true});
-  onScroll();
-})();
-
-var heroState={D:300,t:10,type:'New'};
-function heroCalc(){
-  var per=Math.PI/4*Math.pow(heroState.D/1000,2)*(heroState.t/1000)*7850;
-  document.getElementById('roDia').textContent=heroState.D;
-  document.getElementById('roWt').textContent=per.toFixed(2);
-  document.getElementById('roTot').textContent=Math.round(per*100).toLocaleString('en-IN');
-  document.getElementById('heroDiaLabel').textContent='\u00d8 '+heroState.D+' mm \u00d7 '+heroState.t+' mm \u00b7 '+heroState.type;
-  var scale=0.62+(heroState.D-100)/700*0.55;
-  document.getElementById('discWrap').style.scale=scale;
-  document.getElementById('disc').style.filter=heroState.type==='Old'?'sepia(.45) brightness(.82) contrast(1.05)':'';
-}
-function heroTh(t,btn){heroState.t=t;document.querySelectorAll('#thChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';heroCalc()}
-function heroType(ty,btn){heroState.type=ty;document.querySelectorAll('#typeChoices .choice').forEach(function(b){b.className='choice'});btn.className='choice on';heroCalc()}
-function heroSize(v){heroState.D=parseFloat(v);heroCalc()}
-heroCalc();
 </script>
 </body>
 </html>
