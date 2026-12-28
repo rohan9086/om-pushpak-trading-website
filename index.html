@@ -146,6 +146,28 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;paddin
   .mobilebar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:13px 4px;border-radius:6px;white-space:nowrap;border:1.5px solid var(--line)}
   .mobilebar .m2{background:var(--gold);border-color:var(--gold);color:#fff}
 }
+
+/* rate board */
+.rateboard{background:var(--dark);color:#f2f4f7}
+.rateboard .wrap{display:flex;align-items:center;gap:34px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+.rateboard .rb-title{font-family:Fraunces,serif;font-weight:800;font-size:24px}
+.rateboard .rb-title span{color:var(--gold)}
+.rateboard .rb-date{font-size:12.5px;color:#9aa3ae}
+.rb-items{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}
+.rb-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:14px 20px;min-width:168px}
+.rb-item .k{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9aa3ae}
+.rb-item .v{font-family:Fraunces,serif;font-weight:800;font-size:28px;margin-top:2px}
+.rb-item .v small{font-size:14px;color:#9aa3ae}
+.rb-item .d{font-size:12.5px;font-weight:700}
+.rb-item .d.up{color:#ff8a7a}.rb-item .d.down{color:#4cc38a}.rb-item .d.flat{color:#9aa3ae}
+.rb-note{width:100%;font-size:12.5px;color:#9aa3ae}
+.alert-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.trust-card{border:1px solid var(--line);border-radius:12px;padding:28px;background:#fff}
+.trust-card .ic{font-size:30px}
+.trust-card h3{font-size:18px;margin-top:12px}
+.trust-card p{color:var(--mut);font-size:14.5px;margin-top:8px}
+@media(max-width:900px){.alert-grid,.trust-grid{grid-template-columns:1fr}.rb-items{margin-left:0}}
 </style>
 </head>
 <body>
@@ -183,6 +205,16 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;paddin
     </div>
   </div>
   <img src="img/warehouse.jpg" alt="Steel stock at Om Pushpak warehouse, Vatva Ahmedabad">
+</div></div>
+
+
+<div class="rateboard"><div class="wrap">
+  <div>
+    <div class="rb-title">Today's <span>Rate Board</span></div>
+    <div class="rb-date" id="rbDate">Updated today · Vatva, Ahmedabad</div>
+  </div>
+  <div class="rb-items" id="rbItems"></div>
+  <p class="rb-note">Indicative rates per kg, GST extra. Final rate confirmed on enquiry — steel prices move daily.</p>
 </div></div>
 
 <section id="products"><div class="wrap">
@@ -312,6 +344,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;paddin
         <div><span>Per piece</span><b id="rPer">5.55 kg</b></div>
         <div><span>Quantity</span><b id="rQty">100 pcs</b></div>
         <div><span>Total</span><b id="rTotal">555 kg</b></div>
+        <div><span>Approx amount</span><b id="rAmount">—</b></div>
       </div>
       <p class="note">Theoretical weight at 7,850 kg/m³. Actual weight is confirmed on the weighbridge with slip.</p>
       <button class="btn btn-gold" onclick="sendCalc()">Get rate for this size</button>
@@ -361,6 +394,43 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;paddin
     <details><summary>Which sizes are available?</summary><p>We keep a wide range of MS circles and pipes in ready stock. Share your diameter and thickness — we will confirm whether it is in stock or needs to be arranged.</p></details>
     <details><summary>How fast is delivery?</summary><p>Our warehouse is in Vatva, Ahmedabad, and instant delivery is our speciality. Exact timing is confirmed based on distance and quantity.</p></details>
     <details><summary>How is weight confirmed?</summary><p>The calculator gives theoretical weight. Actual weight is measured on the weighbridge and provided with a slip — full transparency.</p></details>
+  </div>
+</div></section>
+
+
+<section id="trust"><div class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Why Buyers Trust Us</p>
+    <h2>Tol poora, baat saaf</h2>
+    <p class="sub">In steel, trust is everything. This is how we work — every order, every time.</p>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-card"><div class="ic">⚖️</div><h3>Weighbridge slip with every order</h3><p>Material is weighed before loading and the slip goes with your delivery. What you pay for is what you receive.</p></div>
+    <div class="trust-card"><div class="ic">🏭</div><h3>Two warehouses in Vatva</h3><p>Ready stock under our own roof at 2,3 Radhe Estate — come, see the material, then decide.</p></div>
+    <div class="trust-card"><div class="ic">🤝</div><h3>Rate confirmed before dispatch</h3><p>No surprises after loading. Stock, rate and delivery time are confirmed before your material moves.</p></div>
+  </div>
+</div></section>
+
+<section class="stock" id="alert"><div class="wrap">
+  <div class="alert-grid">
+    <div>
+      <p class="eyebrow">Rate Alert</p>
+      <h2>Rate gire, toh khabar mile</h2>
+      <p class="sub">Steel rates change daily. Leave your number and the item you buy — when the rate drops, we inform you first. No spam, only rate updates.</p>
+    </div>
+    <form class="enquiry" onsubmit="return sendAlert(event)">
+      <h3>Get rate alerts</h3>
+      <p class="fsub">Free. One message when the rate moves in your favour.</p>
+      <div class="frow">
+        <div class="field"><label>Your name</label><input type="text" id="aName" placeholder="e.g. Rakesh Patel" required></div>
+        <div class="field"><label>Mobile number</label><input type="text" id="aPhone" placeholder="e.g. 98765 43210" required></div>
+      </div>
+      <div class="field"><label>I regularly buy</label>
+        <select id="aItem"><option>MS Circles</option><option>MS Pipes</option><option>MS Round Bars</option><option>All items</option></select>
+      </div>
+      <button class="btn btn-gold" type="submit">Alert me on rate drop</button>
+      <p class="fnote" id="alertNote">Your number stays with us — never shared.</p>
+    </form>
   </div>
 </div></section>
 
@@ -484,6 +554,42 @@ function sendEnquiry(e){
   e.preventDefault();
   var msg='Hello Om Pushpak Trading Co.,\n\nMy steel requirement:\n- Name: '+document.getElementById('fName').value+'\n- City: '+document.getElementById('fCity').value+'\n- Product: '+document.getElementById('fProduct').value+' ('+document.getElementById('fType').value+')\n- Size: '+document.getElementById('fSize').value+'\n- Quantity: '+document.getElementById('fQty').value+'\n\nPlease confirm stock and today\'s rate.';
   function done(){document.getElementById('formNote').textContent='Enquiry copied — paste it in Instagram DM and send.';window.open('https://www.instagram.com/ompushpak.co/','_blank')}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done).catch(done)}else{done()}
+  return false;
+}
+
+/* ===== Rate Board (owner updates these numbers daily) ===== */
+var RATES={
+  'MS Circles':{rate:58,change:-1},
+  'MS Pipes':{rate:62,change:0},
+  'MS Round Bars':{rate:60,change:1}
+};
+(function(){
+  var d=new Date();
+  document.getElementById('rbDate').textContent='Updated '+d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})+' · Vatva, Ahmedabad';
+  var html='';
+  Object.keys(RATES).forEach(function(k){
+    var r=RATES[k];
+    var cls=r.change<0?'down':r.change>0?'up':'flat';
+    var arrow=r.change<0?'▼ ₹'+Math.abs(r.change)+' today':r.change>0?'▲ ₹'+r.change+' today':'— steady today';
+    html+='<div class="rb-item"><div class="k">'+k+'</div><div class="v">₹'+r.rate+'<small>/kg</small></div><div class="d '+cls+'">'+arrow+'</div></div>';
+  });
+  document.getElementById('rbItems').innerHTML=html;
+})();
+/* amount in calculator */
+var _calc=calc;
+calc=function(){
+  var c=_calc();
+  var key=state.mode==='circle'?'MS Circles':'MS Pipes';
+  var amt=c.total*RATES[key].rate;
+  document.getElementById('rAmount').textContent='₹'+Math.round(amt).toLocaleString('en-IN')+' approx';
+  return c;
+};
+calc();
+function sendAlert(e){
+  e.preventDefault();
+  var msg='Hello Om Pushpak Trading Co.,\n\nPlease add me for rate alerts.\n- Name: '+document.getElementById('aName').value+'\n- Mobile: '+document.getElementById('aPhone').value+'\n- I buy: '+document.getElementById('aItem').value+'\n\nInform me when the rate drops.';
+  function done(){document.getElementById('alertNote').textContent='Details copied — paste in Instagram DM and send. You are on the list.';window.open('https://www.instagram.com/ompushpak.co/','_blank')}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done).catch(done)}else{done()}
   return false;
 }
