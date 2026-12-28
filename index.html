@@ -237,6 +237,24 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;paddin
 .pcard .idx{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent);font-weight:600}
 footer .giant{font-family:Archivo;font-weight:800;font-size:clamp(44px,9.5vw,128px);line-height:.95;letter-spacing:-.02em;color:#fff;margin-bottom:40px}
 footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55)}
+
+/* ===== SCROLL STORY — disc journey ===== */
+.story{position:relative;background:#101216;color:#eef1f4}
+.story-track{height:340vh;position:relative}
+.story-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.story-word{position:absolute;left:50%;top:12%;transform:translateX(-50%);font-family:Archivo;font-weight:800;font-size:clamp(56px,13vw,190px);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);white-space:nowrap;transition:opacity .3s}
+.story-disc{width:min(420px,72vw);aspect-ratio:1;border-radius:50%;position:relative;will-change:transform;
+  background:repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,.05) 0 2px, transparent 2px 5px),
+    conic-gradient(from 210deg,#565d66,#aeb6bf 12%,#6a7178 26%,#c9d1d9 40%,#596068 55%,#9aa3ad 68%,#4c5259 82%,#b9c1ca 93%,#565d66);
+  box-shadow:0 60px 110px rgba(0,0,0,.7), inset 0 0 0 1px rgba(255,255,255,.18), inset 0 -30px 60px rgba(0,0,0,.45), inset 0 24px 44px rgba(255,255,255,.14)}
+.story-hole{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:12%;aspect-ratio:1;border-radius:50%;background:#101216;box-shadow:inset 0 0 0 2px rgba(0,0,0,.6), inset 0 6px 14px rgba(0,0,0,.8);transition:none}
+.story-cap{position:absolute;left:0;right:0;bottom:9%;text-align:center;padding:0 22px}
+.story-cap .t{font-family:Archivo;font-weight:700;font-size:clamp(24px,4.4vw,40px)}
+.story-cap .d{color:#9aa3ad;margin-top:8px;font-size:15.5px}
+.story-cap .cta{margin-top:20px;display:inline-block;background:#f5b301;color:#101216;font-weight:700;padding:13px 26px;border-radius:7px;text-decoration:none}
+.story-prog{position:absolute;right:26px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.story-prog i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);display:block}
+.story-prog i.on{background:#f5b301;transform:scale(1.35)}
 </style>
 </head>
 <body>
@@ -297,6 +315,21 @@ footer .giant span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,
     </div>
   </div>
   <div class="scroll-hint">Scroll</div>
+</div>
+
+<div class="story" id="story">
+  <div class="story-track" id="storyTrack">
+    <div class="story-sticky">
+      <div class="story-word" id="storyWord">CIRCLE</div>
+      <div class="story-disc" id="storyDisc"><div class="story-hole" id="storyHole"></div></div>
+      <div class="story-cap">
+        <div class="t" id="storyTitle">MS Circles — hamari pehchan</div>
+        <div class="d" id="storyDesc">Old aur new, wide range ready stock. Flange, base plate, fabrication — size bhejo.</div>
+        <a class="cta" id="storyCta" href="#enquire" onclick="pickProduct('MS Circles')">Circle ka rate maango</a>
+      </div>
+      <div class="story-prog"><i class="on"></i><i></i><i></i></div>
+    </div>
+  </div>
 </div>
 
 <section id="stock" class="rv"><div class="wrap">
@@ -611,6 +644,40 @@ window.addEventListener('scroll',function(){
     document.getElementById('discStage').style.transform='translateY('+(y*.16)+'px)';
   }
 },{passive:true});
+
+/* scroll story: circle -> pipe -> bar */
+(function(){
+  var track=document.getElementById('storyTrack'),disc=document.getElementById('storyDisc'),
+      hole=document.getElementById('storyHole'),word=document.getElementById('storyWord'),
+      title=document.getElementById('storyTitle'),desc=document.getElementById('storyDesc'),
+      cta=document.getElementById('storyCta'),dots=document.querySelectorAll('.story-prog i');
+  var scenes=[
+    {w:'CIRCLE',t:'MS Circles \u2014 hamari pehchan',d:'Old aur new, wide range ready stock. Flange, base plate, fabrication \u2014 size bhejo.',c:'Circle ka rate maango',p:'MS Circles',hole:12,scale:1},
+    {w:'PIPE',t:'MS Pipes \u2014 structure ke liye',d:'Shed, railing, fabrication. Size aur quantity batao, warehouse se seedha dispatch.',c:'Pipe ka rate maango',p:'MS Pipes',hole:64,scale:.92},
+    {w:'BAR',t:'MS Round Bars \u2014 machining ke liye',d:'Diameter batao, availability confirm karte hain. Forging aur engineering kaam ke liye.',c:'Bar ka rate maango',p:'MS Round Bars',hole:0,scale:.58}
+  ];
+  var cur=-1;
+  function onScroll(){
+    var r=track.getBoundingClientRect();
+    var total=track.offsetHeight-window.innerHeight;
+    var p=Math.min(1,Math.max(0,-r.top/total));
+    var idx=Math.min(2,Math.floor(p*3));
+    var local=(p*3)-idx;
+    var a=scenes[idx],b=scenes[Math.min(2,idx+1)];
+    var holeW=a.hole+(b.hole-a.hole)*Math.min(1,local*1.6);
+    var sc=a.scale+(b.scale-a.scale)*Math.min(1,local*1.6);
+    hole.style.width=holeW+'%';
+    disc.style.transform='rotate('+(p*540)+'deg) scale('+sc+')';
+    if(idx!==cur){
+      cur=idx;
+      word.textContent=a.w;title.textContent=a.t;desc.textContent=a.d;cta.textContent=a.c;
+      cta.setAttribute('onclick',"pickProduct('"+a.p+"')");
+      dots.forEach(function(d,i){d.className=i===idx?'on':''});
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
 </script>
 </body>
 </html>
