@@ -180,54 +180,115 @@ footer .bottom{border-top:1px dashed var(--rule);margin-top:36px;padding-top:20p
   .mobilebar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:13px 4px;border-radius:3px;white-space:nowrap;border:1.5px solid var(--ink);color:var(--ink)}
   .mobilebar .m2{background:var(--ink);color:var(--paper)}
 }
+
+/* ===== CONFIGURATOR (Autoforge structure, steel version) ===== */
+.config{background:#14100e;color:#f2ede6;position:relative;overflow:hidden}
+.config nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0}
+.config .logo{font-family:Fraunces,serif;font-weight:800;font-size:22px;color:#f2ede6;text-decoration:none}
+.config .logo em{color:#e0a51f;font-style:italic}
+.config .links{display:flex;gap:28px}
+.config .links a{color:#cfc7ba;text-decoration:none;font-size:14px;font-weight:600}
+.config .links a:hover{color:#fff}
+.config .reserve{border:1.5px solid rgba(242,237,230,.5);color:#f2ede6;padding:10px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
+.config .reserve:hover{background:#e0a51f;border-color:#e0a51f;color:#14100e}
+.config-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center;padding:26px 0 10px;position:relative}
+.config .ring{position:absolute;left:6%;top:50%;transform:translateY(-52%);width:min(560px,86vw);aspect-ratio:1;border:2px solid rgba(224,165,31,.55);border-radius:50%;pointer-events:none}
+.config .stage{position:relative;text-align:center}
+.config .stage img{width:min(620px,92%);border-radius:14px;display:block;margin:0 auto;box-shadow:0 50px 100px rgba(0,0,0,.65);transition:transform .5s cubic-bezier(.16,1,.3,1),filter .4s}
+.config h1{font-family:Fraunces,serif;font-weight:800;font-size:clamp(36px,5.6vw,64px);line-height:1.04;margin-top:8px}
+.config h1 em{font-style:italic;color:#e0a51f}
+.config .sub2{color:#b7ae9f;margin-top:14px;font-size:16px;max-width:48ch}
+.panel{background:rgba(255,255,255,.045);border:1px solid rgba(242,237,230,.16);border-radius:16px;padding:26px;backdrop-filter:blur(6px)}
+.panel .step{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#e0a51f}
+.panel h2{font-family:Fraunces,serif;font-size:28px;margin:8px 0 4px;color:#f2ede6}
+.panel .grp{margin-top:20px}
+.panel .grp>label{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9a9182;display:block;margin-bottom:10px}
+.swatches{display:flex;gap:9px;flex-wrap:wrap}
+.sw{background:transparent;border:1.5px solid rgba(242,237,230,.35);color:#e8e1d4;padding:9px 15px;border-radius:999px;font-weight:600;font-size:13.5px;cursor:pointer;font-family:Inter}
+.sw:hover{border-color:#fff}
+.sw.on{background:#e0a51f;border-color:#e0a51f;color:#14100e}
+.panel input[type=range]{width:100%;accent-color:#e0a51f;height:28px}
+.panel .price{margin-top:24px;border-top:1px solid rgba(242,237,230,.16);padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.panel .price .k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9a9182}
+.panel .price .v{font-family:Fraunces,serif;font-weight:800;font-size:38px;line-height:1}
+.panel .price .v small{font-size:15px;color:#9a9182}
+.panel .go{margin-top:18px;width:100%;background:#e0a51f;color:#14100e;border:none;padding:16px;border-radius:10px;font-weight:800;font-size:15.5px;cursor:pointer;font-family:Inter}
+.panel .go:hover{background:#f2b92e}
+.stats-strip{border-top:1px solid rgba(242,237,230,.16);margin-top:34px}
+.stats-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:22px;padding-bottom:26px}
+.stats-strip .v{font-family:Fraunces,serif;font-weight:800;font-size:30px}
+.stats-strip .k{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9a9182;margin-top:3px}
+@media(max-width:900px){
+  .config-grid{grid-template-columns:1fr}
+  .config .links{display:none}
+  .stats-strip .wrap{grid-template-columns:1fr 1fr}
+  .config .ring{left:50%;transform:translate(-50%,-58%)}
+}
 </style>
 </head>
 <body>
 
-<div class="reg-head"><div class="wrap">
-  <div>
-    <div class="firm">Om <em>Pushpak</em> Trading Co.</div>
-    <div class="firm-sub">Dealer of old &amp; new mild steel · Est. Vatva, Ahmedabad</div>
-  </div>
-  <div class="reg-meta">
-    Warehouse — <b>2,3 Radhe Estate, Vatva</b><br>
-    Register No. — <b>MS / Circles / Pipes</b><br>
-    Delivery — <b>Instant, Ahmedabad</b>
-  </div>
-</div></div>
-
-<nav class="reg"><div class="wrap">
-  <a href="#stock">Stock Register</a>
-  <a href="#products">Products</a>
-  <a href="#calculator">Weight Challan</a>
-  <a href="#process">Order Kaise</a>
-  <a href="#faq">Sawaal</a>
-  <a class="cta" href="#enquire">Requirement Bhejo</a>
-</div></nav>
-
-<header class="entry"><div class="wrap">
-  <div class="stamp"><span><b>Ready Stock</b><br>Instant<br>Delivery<br>Vatva</span></div>
-  <p class="no">Entry No. 01 — Aaj ka stock</p>
-  <div class="entry-grid">
-    <div>
-      <h1>MS circle chahiye? <em>Stock ready hai.</em></h1>
-      <p class="lead">Vatva, Ahmedabad se old aur new mild steel — MS circles, MS pipes, round bars. Size bhejo, stock aur aaj ka rate confirm karke dete hain. Kaam rukna nahi chahiye, bas yahi soch hai.</p>
-      <div style="display:flex;gap:12px;margin-top:30px;flex-wrap:wrap">
-        <a class="btn btn-dark" href="#enquire">Requirement bhejo</a>
-        <a class="btn btn-line" href="#stock">Register dekho</a>
+<div class="config"><div class="wrap">
+  <nav>
+    <a class="logo" href="#">Om <em>Pushpak</em></a>
+    <div class="links">
+      <a href="#stock">Stock</a><a href="#products">Products</a><a href="#process">Order Kaise</a><a href="#faq">Sawaal</a>
+    </div>
+    <a class="reserve" href="#enquire">Requirement bhejo</a>
+  </nav>
+  <div class="config-grid">
+    <div class="ring"></div>
+    <div class="stage">
+      <h1>Apna size banao, <em>wazan dekho.</em></h1>
+      <p class="sub2">MS circle, pipe ya round bar — diameter, thickness, old ya new. Jo banao ge, wahi warehouse se niklega.</p>
+      <img id="stageImg" src="img/disc-hero.jpg" alt="MS steel circle disc">
+    </div>
+    <div class="panel">
+      <div class="step">01 — Configure</div>
+      <h2 id="panelTitle">MS Circle</h2>
+      <div class="grp"><label>Item</label>
+        <div class="swatches">
+          <button class="sw on" onclick="cfgItem('circle',this)">Circle</button>
+          <button class="sw" onclick="cfgItem('pipe',this)">Pipe</button>
+          <button class="sw" onclick="cfgItem('bar',this)">Round Bar</button>
+        </div>
       </div>
-    </div>
-    <div class="ledger">
-      <div class="lh"><span>Stock Ledger</span><b>Live</b></div>
-      <div class="row"><span class="k">MS Circles</span><span class="v"><span class="in">● In stock</span> — wide range</span></div>
-      <div class="row"><span class="k">MS Pipes</span><span class="v"><span class="in">● In stock</span> — as per size</span></div>
-      <div class="row"><span class="k">MS Round Bars</span><span class="v"><span class="ask">● On enquiry</span></span></div>
-      <div class="row"><span class="k">Material</span><span class="v">Old &amp; new mild steel</span></div>
-      <div class="row"><span class="k">Rate</span><span class="v">Roz ka bhaav, enquiry par</span></div>
+      <div class="grp"><label>Diameter — <span id="cfgDiaLabel">300 mm</span></label>
+        <input type="range" id="cfgDia" min="50" max="800" step="10" value="300" oninput="cfgCalc()">
+      </div>
+      <div class="grp"><label>Thickness</label>
+        <div class="swatches" id="cfgTh">
+          <button class="sw" onclick="cfgThSet(6,this)">6</button>
+          <button class="sw" onclick="cfgThSet(8,this)">8</button>
+          <button class="sw on" onclick="cfgThSet(10,this)">10</button>
+          <button class="sw" onclick="cfgThSet(12,this)">12</button>
+          <button class="sw" onclick="cfgThSet(16,this)">16 mm</button>
+        </div>
+      </div>
+      <div class="grp"><label>Material</label>
+        <div class="swatches" id="cfgType">
+          <button class="sw on" onclick="cfgTypeSet('New',this)">New steel</button>
+          <button class="sw" onclick="cfgTypeSet('Old',this)">Old steel</button>
+        </div>
+      </div>
+      <div class="price">
+        <div><div class="k">Weight / piece</div><div class="v"><span id="cfgWt">5.55</span> <small>kg</small></div></div>
+        <div style="text-align:right"><div class="k">100 pcs</div><div class="v" style="font-size:26px"><span id="cfgTot">555</span> <small>kg</small></div></div>
+      </div>
+      <button class="go" onclick="cfgSend()">Isi build ka rate maango</button>
     </div>
   </div>
+</div>
+<div class="stats-strip"><div class="wrap">
+  <div><div class="v">3</div><div class="k">Products — circle, pipe, bar</div></div>
+  <div><div class="v">2</div><div class="k">Warehouses, Vatva</div></div>
+  <div><div class="v">Old + New</div><div class="k">Dono material ready</div></div>
+  <div><div class="v">Instant</div><div class="k">Delivery, Ahmedabad</div></div>
+</div></div>
+</div>
 
-  <div class="challan" id="calculator">
+<header class="entry" style="padding-top:44px"><div class="wrap">
+<div class="challan" id="calculator">
     <div class="ch">
       <span class="t">Weight Challan — size daalo, wazan jaano</span>
       <span class="n">Challan No. OP/W/001</span>
@@ -518,6 +579,43 @@ function sendEnquiry(e){
 }
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+/* configurator */
+var cfg={item:'circle',t:10,type:'New'};
+var cfgImgs={circle:'img/disc-hero.jpg',pipe:'img/pipe-ends.jpg',bar:'img/warehouse.jpg'};
+var cfgNames={circle:'MS Circle',pipe:'MS Pipe',bar:'MS Round Bar'};
+function cfgItem(it,btn){cfg.item=it;btn.parentNode.querySelectorAll('.sw').forEach(function(b){b.className='sw'});btn.className='sw on';
+  document.getElementById('panelTitle').textContent=cfgNames[it];
+  var img=document.getElementById('stageImg');img.style.opacity=.25;
+  setTimeout(function(){img.src=cfgImgs[it];img.style.opacity=1},220);
+  cfgCalc();}
+function cfgThSet(t,btn){cfg.t=t;document.querySelectorAll('#cfgTh .sw').forEach(function(b){b.className='sw'});btn.className='sw on';cfgCalc()}
+function cfgTypeSet(ty,btn){cfg.type=ty;document.querySelectorAll('#cfgType .sw').forEach(function(b){b.className='sw'});btn.className='sw on';
+  document.getElementById('stageImg').style.filter=ty==='Old'?'sepia(.5) brightness(.8) contrast(1.06)':'';
+  cfgCalc()}
+function cfgCalc(){
+  var D=parseFloat(document.getElementById('cfgDia').value);
+  document.getElementById('cfgDiaLabel').textContent=D+' mm';
+  var per;
+  if(cfg.item==='pipe'){per=Math.PI*((D-cfg.t)/1000)*(cfg.t/1000)*6*7850}
+  else if(cfg.item==='bar'){per=Math.PI/4*Math.pow(D/1000,2)*6*7850}
+  else{per=Math.PI/4*Math.pow(D/1000,2)*(cfg.t/1000)*7850}
+  document.getElementById('cfgWt').textContent=per.toFixed(2);
+  document.getElementById('cfgTot').textContent=Math.round(per*100).toLocaleString('en-IN');
+  var scale=.86+(D-50)/750*.26;
+  document.getElementById('stageImg').style.transform='scale('+scale+')';
+  return{D:D,per:per};
+}
+function cfgSend(){
+  var c=cfgCalc();
+  pickProduct(cfgNames[cfg.item]+'s');
+  document.getElementById('fType').value=cfg.type;
+  document.getElementById('fSize').value=c.D+' × '+cfg.t+' mm';
+  document.getElementById('fQty').value='100 pcs (approx '+Math.round(c.per*100)+' kg)';
+  document.getElementById('enquire').scrollIntoView({behavior:'smooth'});
+  document.getElementById('formNote').textContent='Configurator wala build bhar diya hai — naam aur sheher bhar ke bhejo.';
+}
+cfgCalc();
 </script>
 </body>
 </html>
